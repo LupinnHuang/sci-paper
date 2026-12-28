@@ -1,0 +1,1364 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SCI 论文写作模板与资料库 · 物理、化学与光谱学</title>
+<style>
+*{box-sizing:border-box;color:#000}body{background:white;font:16px/1.75 "Microsoft YaHei","PingFang SC",Arial,sans-serif;max-width:1240px;margin:auto;padding:22px clamp(16px,4.6vw,70px) 60px}a{text-decoration:underline;text-underline-offset:4px;overflow-wrap:anywhere}a:hover,button:hover{ text-decoration:underline;text-underline-offset:5px}header,footer,.row,.tabs,.line{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
+header{font:600 13px Georgia,serif;letter-spacing:1.8px;border-top:3px solid;padding:13px 0;border-bottom:1px solid}h1,h2,h3,.serif,.num{font-family:Georgia,"Times New Roman","SimSun",serif;line-height:1.28}h1{font-size:clamp(31px,4vw,49px);margin:23px 0 10px;letter-spacing:-.4px}h2{font-size:26px;margin:24px 0 14px}h3{margin:20px 0 7px;font-size:20px}p{margin:8px 0 14px}.sub{font-size:15px;margin-bottom:22px}.tabs{justify-content:flex-start;border-top:1px solid;border-bottom:1px solid;gap:clamp(10px,4vw,54px);margin-bottom:24px}
+button,select,input{font:inherit;color:#000;border:1px solid #000;background:white;padding:8px 12px;border-radius:0;max-width:100%;cursor:pointer}input::placeholder{color:#000}button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{outline:2px solid #000;outline-offset:4px}
+.tabs button{background:none;border:0;padding:12px 0;font-size:16px;border-bottom:4px solid transparent}.tabs button[aria-pressed=true]{border-color:#000;font-weight:bold}button.major{border:2px solid;padding:7px 19px;font-weight:700}button.minor{border:0;text-decoration:underline;text-underline-offset:4px;padding:4px 0}button:active{transform:translateY(1px)}
+.split{display:grid;grid-template-columns:33% 1fr;gap:36px}.fields{border-right:1px solid;padding-right:28px}label.field{font-weight:bold;display:block;padding:0 0 4px;margin-top:14px}.fields select{width:100%}.eyebrow{font:600 12px/1.6 Georgia,serif;letter-spacing:1.7px;margin-bottom:10px}.fields h2,.right h2{margin-top:0}.check{display:block;margin:9px 0;cursor:pointer}.check input{width:16px;height:16px;vertical-align:-2px;margin:0 6px 0 0;accent-color:black}select,input{font-size:15px}.buttons{display:flex;gap:12px;flex-wrap:wrap;margin-top:19px}small,.small,.explain,footer{font-size:13px;line-height:1.75}.explain{margin:12px 0}
+.rule{border-top:1px solid #000;margin-top:19px;padding-top:14px}.big{font-size:clamp(23px,2.3vw,32px);font-weight:bold;margin-top:7px;line-height:1.18}.right{min-width:0}.focus{border-left:3px solid;padding:0 0 0 15px;margin:15px 0 19px}
+.line{display:grid;grid-template-columns:24px 1fr;gap:14px;align-items:start;margin-bottom:4px}.num{font-size:17px;font-style:italic}.eng{font-family:Georgia,"Times New Roman",serif;font-size:17px;line-height:1.54}.refs a{display:inline-block;margin-right:14px;font-size:14px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}.entry{border-top:1px solid;padding:16px 0}.entry h3{margin:0 0 8px}.entry p{font-size:15px}.entry .num{margin-right:14px}
+table{width:100%;border-collapse:collapse;text-align:left;font-size:14px;line-height:1.65}td,th{padding:11px 13px 11px 0;vertical-align:top;border-bottom:1px solid;overflow-wrap:anywhere}th{border-top:2px solid}td:last-child,th:last-child{padding-right:0}td strong{font-size:15px}td small{display:block;margin:4px 0}.tools{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0;align-items:center}.tools input{flex:1;min-width:130px;cursor:text}.tools select{max-width:100%}#hits{font-size:14px;margin:5px 0 9px}
+details{border-top:1px solid;margin-top:14px;padding-top:12px}summary{cursor:pointer;font-weight:bold}#preview h3{border-top:1px solid;padding-top:14px}#preview .Guide{margin-left:12px;font:14px/1.7 "Microsoft YaHei",sans-serif}#preview .Heading1,#preview .Title{font-weight:bold;font-size:20px}#preview .Heading2{font-weight:bold}footer{margin-top:34px;border-top:2px solid;padding:13px 0}.one{max-width:880px}.note{font-size:14px;margin-top:12px}ol li{padding:5px 0}.fine{font-size:14px}.tabnum{font:italic 16px Georgia,serif;margin-right:8px}#journalTable td:first-child{width:25%}.plain{padding-left:20px}
+@media(max-width:840px){.split,.cards{grid-template-columns:1fr}.fields{border-right:none;border-bottom:1px solid;padding:0 0 20px}.tabs{gap:14px}.tabs button{font-size:14px}.tabnum{display:none}.lib table,.lib tbody,.lib td,.lib tr{display:block;width:100%}.lib thead{display:none}.lib tr{border-top:1px solid;padding:12px 0}.lib td{border:none;padding:3px 0}.lib td small{display:inline;margin-right:8px}.fields select{max-width:500px}.tools select{max-width:100%}.tools input{min-width:80%}header{letter-spacing:1px}.row{align-items:start}}
+@media print{body{max-width:none;padding:0;font-size:10pt}button,.tools,nav,.fields,header,.tabs,footer{display:none!important}.split,.cards{display:block}.entry,tr{break-inside:avoid}a{color:black}table{font-size:10pt}}
+</style>
+<header><span>SCIENCE &amp; SPECTROSCOPY</span><span>MANUSCRIPT WORKBOOK　 /　2026.12</span></header>
+<h1>SCI 论文写作模板与资料库</h1>
+<p class="sub">物理、化学与光谱学原创研究　　7 个研究方向　　35 条有开放许可依据的模板与代码包</p>
+<nav class="tabs" aria-label="主要功能">
+<button data-tab="draft" aria-pressed="true"><span class="tabnum">01</span>生成初稿</button>
+<button data-tab="how"><span class="tabnum">02</span>分段写法</button>
+<button data-tab="compare"><span class="tabnum">03</span>模板精华与选刊</button>
+<button data-tab="library"><span class="tabnum">04</span>检索 68 条资料</button>
+</nav>
+<noscript>请使用启用 JavaScript 的浏览器打开本地文件，或直接使用随附 Word 模板。</noscript>
+<main><section id="draft">
+<div class="split">
+<div class="fields"><h2>选择论文内容</h2>
+<label for="route" class="field">研究方向</label><select id="route"></select>
+<label for="journal" class="field">目标刊写作提示</label><select id="journal"></select>
+<p class="explain" id="rule"></p>
+<div class="rule">
+<label class="check"><input type="checkbox" id="theory" checked>理论基础与方法改进</label>
+<label class="check"><input type="checkbox" id="model" checked>五段模型与验证</label>
+<label class="check"><input type="checkbox" id="si" checked>附补充材料范本</label>
+<label class="check"><input type="checkbox" id="tips" checked>保留中文写作提示</label>
+</div>
+<div class="buttons"><button id="word" class="major">下载 Word</button><button id="tex">LaTeX 源码</button></div>
+<p class="explain" id="status" aria-live="polite"></p>
+<p class="explain">在本机生成可编辑初稿。取消中文提示即可生成纯英文句架。TeX 里的提示只作源文件注释。保存前请确认文章类型、实验设计与证据相符。</p>
+<p class="explain">选刊会改变提示和部分章节标题，最终版式请使用相应刊方文件。网页保留模板原文，每次下载均从空白占位符开始。</p>
+</div>
+<div class="right">
+<div class="eyebrow" id="subject"></div>
+<div id="sample"></div>
+<details id="show"><summary>展开预览全部段落与表格</summary><div id="preview"></div></details>
+</div></div></section>
+<section hidden id="how"></section>
+<section hidden id="compare"></section>
+<section hidden class="lib" id="library">
+<h2>来源与许可索引</h2>
+<p class="fine">35 条标有开放许可的模板、类包或仓库，12 条其他公开模板入口，21 条指南、标准和写作参考。按资料条目计数，同一体系的期刊示例或不同语言实现可分别列出。每条“可借鉴的做法”是面向本模板的归纳，期刊硬性规定请看对应指南。</p>
+<div class="tools"><input type="search" id="query" placeholder="检索 Raman、ACS、Word、CC0 等" aria-label="检索资料">
+<select id="category" aria-label="资料类型"><option value="">全部类型</option><option value="0">许可明确的模板</option><option value="1">其他公开模板</option><option value="2">写作与规范</option></select>
+<select id="area" aria-label="领域"><option value="">全部方向</option><option>物理</option><option>化学</option><option>光谱</option><option>通用</option></select>
+<select id="format" aria-label="格式"><option value="">全部格式</option><option>Word</option><option>LaTeX</option><option>Typst</option><option>Quarto</option><option>Markdown</option><option>指南</option><option>写法</option><option>数据规范</option></select>
+<button id="reset" class="minor">重置</button></div>
+<p id="hits" aria-live="polite"></p>
+<table><thead><tr><th style="width:30%">来源与直达链接</th><th style="width:23%">许可范围或用途</th><th>可借鉴的做法</th></tr></thead><tbody id="rows"></tbody></table>
+<details open><summary>如何判断能否复用</summary>
+<p class="fine">优先核对实际下载版本的源文件头、LICENSE、CTAN 许可栏与发布者说明。CC0、CC BY、LPPL、MIT 和 GPL 条款各异。仓库许可只说明相应范围，不覆盖全部外部依赖、商标、示例插图或发表文章。Other 表示要查看作品内说明，未确认的条目只提供查阅入口。官方、作者与社区来源按页面标示区分。</p>
+<p class="fine">检索覆盖学会与出版商官网、CTAN、Overleaf、GitHub 和 Typst Universe。收录以可见源码、可下载模板或有独立写作价值的原始指南为准。未把会议版、学位论文、纯引文样式和重复镜像计为期刊模板。开放库用于起草，期刊是否接收某种格式、是否收录于 SCIE 需逐刊核实。</p></details>
+</section></main>
+<footer><span>离线生成，无需联网。只有打开来源链接时才会访问外部网站。</span><button class="minor" id="top">回到顶部 ↑</button></footer>
+<script>
+'use strict';
+
+const DB=[
+ [
+  "R",
+  "0",
+  "物理 光谱",
+  "REVTeX · APS / AIP",
+  "LaTeX",
+  "学会类包",
+  "LPPL 1.3c",
+  "https://ctan.org/pkg/revtex",
+  "先定物理量与编号，再按期刊切换类选项。长推导进附录，符号首次出现时说明单位和可观测量。",
+  "https://www.overleaf.com/latex/templates/aps-physical-review-journals-template/kdtxdvcpfstb"
+ ],
+ [
+  "A",
+  "0",
+  "物理 化学 光谱",
+  "AIP Publishing · JCP / RSI / APL Photonics",
+  "LaTeX",
+  "出版社示例",
+  "CC BY 4.0（示例页）",
+  "https://www.overleaf.com/latex/templates/template-for-submission-to-aip-publishing-journals/xhsskcchtbxf",
+  "将数据公开、受限或延迟公开的真实情况写明。此为 REVTeX 体系内另列的示例，编译设置按现刊更新。",
+  "https://ctan.org/pkg/revtex"
+ ],
+ [
+  "I",
+  "0",
+  "物理 光谱",
+  "IOP Publishing · iopjournal",
+  "LaTeX",
+  "出版社示例",
+  "LPPL 1.3c",
+  "https://www.overleaf.com/latex/templates/template-for-iop-publishing-journals/dbftskdgszdz",
+  "题名页管理文章类型、ORCID 和匿名选项。摘要先交代研究范围，再写读者能理解的结果。"
+ ],
+ [
+  "S",
+  "0",
+  "物理 光谱",
+  "SPIE Journals · spieman",
+  "LaTeX",
+  "学会期刊示例",
+  "CC BY 4.0（示例页）",
+  "https://www.overleaf.com/latex/templates/spie-journal-papers-sample-manuscript-showing-style-and-formatting-specifications/vdydzwfvfvqg",
+  "先用目的、方法、结果、意义四项核对摘要，再按刊种决定是否加小标题。不要误用 SPIE 会议版。"
+ ],
+ [
+  "IEEE",
+  "0",
+  "物理 光谱",
+  "IEEEtran · Transactions",
+  "LaTeX",
+  "期刊类包",
+  "LPPL 1.3",
+  "https://ctan.org/pkg/ieeetran",
+  "多子图共用一条图注，逐面板解释曲线、符号和条件。传感器论文可按此整理器件对照。",
+  "https://www.overleaf.com/latex/templates/ieee-journal-paper-template/jbbbdkztwxrd"
+ ],
+ [
+  "U",
+  "0",
+  "物理 化学 光谱",
+  "IUCr Journals · 同步辐射与晶体学",
+  "LaTeX",
+  "学会示例",
+  "主 .tex 为 CC0，页面 CC BY 4.0",
+  "https://www.overleaf.com/latex/templates/template-for-international-union-of-crystallography-iucr-journals/xvbhjmctrdqr",
+  "将装置能力与实际测量配对，列出光路、样品环境、探测器及证据。类文件另核。",
+  "https://journals.iucr.org/s/services/notesforauthors.html"
+ ],
+ [
+  "AA",
+  "0",
+  "物理 光谱",
+  "AASTeX · AAS Journals",
+  "LaTeX",
+  "学会类包",
+  "LPPL 1.3c",
+  "https://ctan.org/pkg/aastex",
+  "谱线太多时，正文展示关键峰，完整表附列名、单位、缺失标记及文件说明。",
+  "https://journals.aas.org/aastex-v6-0-author-guide/"
+ ],
+ [
+  "cmp",
+  "0",
+  "物理",
+  "Condensed Matter Physics · cmpj",
+  "LaTeX",
+  "期刊类包",
+  "LPPL 1.3c",
+  "https://ctan.org/pkg/cmpj",
+  "将材料、控制变量和可测响应写入独立可读的摘要。图表随首次解释出现。",
+  "https://cmpj2.icmp.lviv.ua/index.php/cmpj/about/submissions"
+ ],
+ [
+  "Q",
+  "0",
+  "物理",
+  "Quantum · quantumarticle",
+  "LaTeX",
+  "期刊仓库",
+  "LPPL 1.3c 或更高",
+  "https://github.com/quantum-journal/quantum-journal",
+  "将假设、可检验预测及推导范围分别写清，正文编号引用详细证明和可定位的文献。"
+ ],
+ [
+  "RA",
+  "0",
+  "物理 光谱",
+  "RAS Techniques and Instruments · RASTI",
+  "LaTeX",
+  "期刊类包",
+  "LPPL 1.3",
+  "https://ctan.org/pkg/rasti-journal",
+  "仪器与方法论文交代适用对象、性能边界和软件入口。软件有公开维护渠道时给出位置。",
+  "https://academic.oup.com/rasti/pages/general-instructions?login=false"
+ ],
+ [
+  "MN",
+  "0",
+  "物理 光谱",
+  "MNRAS · mnras",
+  "LaTeX",
+  "期刊类包",
+  "LPPL 1.3",
+  "https://ctan.org/pkg/mnras",
+  "表上写明比较任务，图下解释量纲和标记。将公开数据表与数据声明相连。",
+  "https://tug.ctan.org/macros/latex/contrib/mnras/mnras_guide.pdf"
+ ],
+ [
+  "BP",
+  "0",
+  "物理 化学",
+  "Biophysical Journal",
+  "LaTeX",
+  "学会示例",
+  "CC BY 4.0（示例页）",
+  "https://www.overleaf.com/latex/templates/biophysical-journal-template/pxxcptphxdhv",
+  "摘要独立说明体系、观测和意义，具体图号与参考文献留给正文。"
+ ],
+ [
+  "PLB",
+  "0",
+  "物理",
+  "Physics Letters B",
+  "LaTeX",
+  "出版社示例",
+  "页面 CC BY 4.0，源码另标 LPPL",
+  "https://www.overleaf.com/latex/templates/elsevier-physics-letters-b-journal-template/vdymppdhcwrx",
+  "短稿围绕一个物理判断组织。将亮点和图文摘要设为独立部件。这是 elsarticle 的期刊示例。"
+ ],
+ [
+  "ACS",
+  "0",
+  "化学 光谱",
+  "ACS · 现行简稿 acs-template",
+  "LaTeX",
+  "作者仓库与 ACS 示例",
+  "CC0（模板源文件）",
+  "https://github.com/josephwright/acs-template",
+  "以简洁正文组织实验、结果及支持信息，引用可用 chem-acs。Overleaf 总栏为 Other，源码首部写明 CC0。",
+  "https://www.overleaf.com/latex/templates/latex-template-for-american-chemical-society-acs-journal-submissions/nzngbcrcptmm"
+ ],
+ [
+  "AS",
+  "0",
+  "化学",
+  "ACS · achemso 历史版",
+  "LaTeX",
+  "社区类包",
+  "LPPL 1.3c 等，按文件核对",
+  "https://ctan.org/pkg/achemso",
+  "用来读旧稿的作者单位、图表和 SI 结构。维护者已推荐新稿使用精简模板，不以旧版判断现行要求。"
+ ],
+ [
+  "BN",
+  "0",
+  "化学 物理",
+  "Beilstein Journal of Nanotechnology",
+  "LaTeX Word",
+  "研究所类包",
+  "LPPL 1.3c（仅 LaTeX 包）",
+  "https://ctan.org/pkg/beilstein",
+  "纳米材料的结构、性能和解释可相邻编排。每份补充文件写清内容、格式与用途。Word 另核许可。",
+  "https://www.beilstein-journals.org/bjnano/templates"
+ ],
+ [
+  "K",
+  "0",
+  "化学 物理",
+  "KONA Powder and Particle Journal",
+  "LaTeX",
+  "作者示例",
+  "CC BY 4.0（示例页）",
+  "https://www.overleaf.com/latex/templates/kona-powder-and-particle-journal/rqthtpsxccgs",
+  "适合粉末、颗粒稿打底。把粒径定义、分布、制样和独立样本来源放在同一节。示例较早。"
+ ],
+ [
+  "EL",
+  "0",
+  "光谱 化学 物理",
+  "Elsevier · elsarticle",
+  "LaTeX",
+  "出版社类包",
+  "LPPL 1.3",
+  "https://ctan.org/pkg/elsarticle",
+  "先准备作者信息、关键词及主稿。数字顺序或作者年份引文可按刊切换，勿手编编号。",
+  "https://www.ctan.org/tex-archive/macros/latex/contrib/elsarticle"
+ ],
+ [
+  "CAS",
+  "0",
+  "光谱 化学 物理",
+  "Elsevier · CAS 单栏与双栏",
+  "LaTeX",
+  "出版社类包",
+  "LPPL 1.3c",
+  "https://ctan.org/pkg/els-cas-templates",
+  "把 Highlights、Graphical abstract 与摘要分别构思。单栏和双栏算同一包，是否提交附加文件看具体期刊。",
+  "https://www.overleaf.com/latex/templates/elseviers-cas-latex-double-column-template/hhzpymgjmxfk"
+ ],
+ [
+  "CL",
+  "0",
+  "通用",
+  "Capra Lab · Manuscript Template",
+  "Word LaTeX",
+  "研究组仓库",
+  "MIT（仓库）",
+  "https://github.com/CapraLab/lab-manuscript-template",
+  "写作提示和净版分开，图用内容短名管理。正文和 SI 编排呼应。这里按 GitHub 的授权记录。"
+ ],
+ [
+  "MB",
+  "0",
+  "通用",
+  "Manubot · Rootstock",
+  "Markdown",
+  "社区仓库",
+  "默认 CC BY 4.0，部分路径亦可 CC0",
+  "https://github.com/manubot/rootstock",
+  "章节分文件，用稳定标识符登记引文，保存每次修订依据。适合多作者维护。"
+ ],
+ [
+  "OU",
+  "0",
+  "通用",
+  "Oxford University Press · OUP Authoring",
+  "LaTeX",
+  "出版社类包",
+  "LPPL 1.3",
+  "https://ctan.org/pkg/oup-authoring-template",
+  "将题名页、摘要、正文、文末信息分开维护，切换期刊时先确认稿件类型和期刊子样式。"
+ ],
+ [
+  "PJ",
+  "0",
+  "通用",
+  "PeerJ · Journal Submissions",
+  "LaTeX",
+  "出版社示例",
+  "CC BY 4.0（示例页）",
+  "https://www.overleaf.com/latex/templates/latex-template-for-peerj-journal-and-pre-print-submissions/ptdwfrqxqzbn",
+  "先搭一个可读的审稿单栏版，让图表与方法、结果的引用逐一对应。"
+ ],
+ [
+  "RH",
+  "0",
+  "通用",
+  "Rho Class · Research Article",
+  "LaTeX",
+  "社区模板",
+  "CC BY 4.0",
+  "https://www.overleaf.com/latex/templates/rho-class-research-article-template/bpgjxjjqhtfy",
+  "可试排公式、表格和附属信息。投稿前移除范本的日期及版权栏。"
+ ],
+ [
+  "GM",
+  "0",
+  "通用",
+  "Bijesh Mishra · General Manuscript",
+  "LaTeX",
+  "作者示例",
+  "CC BY 4.0（示例页）",
+  "https://www.overleaf.com/latex/templates/general-manuscript-template-everything-you-need/whydyvmpysqp",
+  "将算法步骤、关键公式和附录分工，正文说明输入输出，附录记录实现。"
+ ],
+ [
+  "QA",
+  "0",
+  "化学 光谱",
+  "Quarto · ACS",
+  "Quarto",
+  "社区扩展",
+  "MIT（仓库）",
+  "https://github.com/quarto-journals/acs",
+  "计算和写作可共用数据源。PDF 依赖旧版 achemso，不能据此判断新稿格式。"
+ ],
+ [
+  "QE",
+  "0",
+  "光谱 化学 物理",
+  "Quarto · Elsevier",
+  "Quarto",
+  "社区扩展",
+  "MIT（仓库）",
+  "https://github.com/quarto-journals/elsevier",
+  "把作图、汇总表和引用关联到同一脚本，减少摘要指标与结果表不一致的情况。"
+ ],
+ [
+  "QP",
+  "0",
+  "通用",
+  "Quarto · PLOS",
+  "Quarto",
+  "社区扩展",
+  "MIT（仓库）",
+  "https://github.com/quarto-journals/plos",
+  "用统一图号与表号处理多次重排，投递时检查图像分件和官方 LaTeX 规则。"
+ ],
+ [
+  "QB",
+  "0",
+  "物理",
+  "Quarto · Biophysical Journal",
+  "Quarto",
+  "社区扩展",
+  "MIT（仓库）",
+  "https://github.com/quarto-journals/biophysical-journal",
+  "把数据计算与图注放在相邻源块中，便于追查物理拟合结果。所含第三方文件另核。"
+ ],
+ [
+  "QG",
+  "0",
+  "物理 光谱",
+  "Quarto · AGU",
+  "Quarto",
+  "社区扩展",
+  "MIT（仓库）",
+  "https://github.com/quarto-journals/agu",
+  "适合光学遥感和环境测量的可重算图表。将面向同行的摘要和通俗解释分开起草。"
+ ],
+ [
+  "TR",
+  "0",
+  "物理",
+  "Typst · revtyp",
+  "Typst",
+  "社区模板",
+  "template 目录 MIT-0，其余按 GPLv3 等",
+  "https://typst.app/universe/package/revtyp/",
+  "APS 风格的草稿可先处理长公式、双栏和作者信息。CSL 许可说明另见包页。"
+ ],
+ [
+  "TC",
+  "0",
+  "化学",
+  "Typst · chemicoms-paper",
+  "Typst",
+  "社区模板",
+  "MIT-0",
+  "https://typst.app/universe/package/chemicoms-paper",
+  "参考 RSC 短文双栏，明确短标题、作者关系与贡献。ChemComm 正式稿须查官网。"
+ ],
+ [
+  "TA",
+  "0",
+  "物理 化学 光谱",
+  "Typst · aloecius-aip",
+  "Typst",
+  "社区模板",
+  "MIT",
+  "https://typst.app/universe/package/aloecius-aip/",
+  "化学物理起草，先理清共同一作、单位映射及通讯信息，再迁移至目标刊格式。"
+ ],
+ [
+  "TE",
+  "0",
+  "光谱 通用",
+  "Typst · elsearticle",
+  "Typst",
+  "社区模板",
+  "MIT",
+  "https://typst.app/universe/package/elsearticle/",
+  "多图稿先定义子图标识、附录和引用，再调整布局。与 elsarticle 的 LaTeX 类包分开。"
+ ],
+ [
+  "TS",
+  "0",
+  "通用",
+  "Typst · stellar-springer-nature",
+  "Typst",
+  "社区模板",
+  "MIT-0",
+  "https://typst.app/universe/package/stellar-springer-nature",
+  "长短标题、作者单位和文后声明分字段保存，适合合作者共同审阅。"
+ ],
+ [
+  "O",
+  "1",
+  "物理 光谱",
+  "Optica Publishing Group · 通用稿",
+  "Word LaTeX",
+  "学会入口",
+  "示例页 Other，整包未确认",
+  "https://opg.optica.org/content/author/portal/item/templates-default/",
+  "Optics Express、Applied Optics 等可选精简或完整版。不同曲线兼用线型和符号，正文、数据声明与参考文献的 Dataset 编号一致。",
+  "https://www.overleaf.com/latex/templates/universal-manuscript-template-for-optica-publishing-group-journals/ybkgndgdxpzy"
+ ],
+ [
+  "OS",
+  "1",
+  "物理 光谱",
+  "Optica · Supplementary Material",
+  "LaTeX",
+  "学会示例",
+  "Other",
+  "https://www.overleaf.com/latex/templates/latex-template-for-preparing-supplementary-material-for-submission-to-optica-publishing-groups-journals/tzgytvsqrftn",
+  "把复现细节、额外图表放入补充件，关键比较与结论所需的证据留在主文。沿用期刊的补件封面规定。"
+ ],
+ [
+  "LAM",
+  "1",
+  "物理 光谱",
+  "Light: Advanced Manufacturing",
+  "Word LaTeX",
+  "期刊入口",
+  "未确认",
+  "https://www.light-am.com/news/guidance.htm",
+  "光学制造稿保留设计、加工、表征与应用的对应关系。图紧跟首次解释，详细容差表进 SI。"
+ ],
+ [
+  "RS",
+  "1",
+  "化学 光谱",
+  "RSC · Article / Communication",
+  "Word LaTeX",
+  "学会入口",
+  "通用示例 Other",
+  "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/article-templates",
+  "提供通用长文、短讯、Faraday Discussions 等入口。ChemComm 的 Communication 需用专用模板，勿套用长文格式。",
+  "https://www.overleaf.com/latex/templates/royal-society-of-chemistry-article-template/vffpnxpmxdfz"
+ ],
+ [
+  "PC",
+  "1",
+  "化学 物理 光谱",
+  "RSC · PCCP 与 Soft Matter",
+  "LaTeX",
+  "学会分刊入口",
+  "未确认整包",
+  "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/article-templates",
+  "PCCP 稿用实验或计算变化回答物理化学问题，明确竞争机制。此处与通用 RSC 共用下载页，下拉至 LaTeX 分刊链接。",
+  "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/pccp"
+ ],
+ [
+  "BO",
+  "1",
+  "化学",
+  "Beilstein Journal of Organic Chemistry",
+  "Word ChemDraw",
+  "研究所入口",
+  "未确认",
+  "https://www.beilstein-journals.org/bjoc/templates",
+  "同步统一化合物编号、结构图和实验表征顺序。结构图样式和正文范本分开下载。"
+ ],
+ [
+  "SP",
+  "1",
+  "通用",
+  "Springer Nature · sn-jnl",
+  "LaTeX",
+  "出版社示例",
+  "Other",
+  "https://www.overleaf.com/latex/templates/springer-nature-latex-template/myxmhdsbzkyd",
+  "在文末分别核对资助、利益、数据、代码、材料与贡献。具体期刊可能另有结构要求。"
+ ],
+ [
+  "W",
+  "1",
+  "通用 化学 光谱",
+  "Wiley · WileyDesign",
+  "LaTeX",
+  "出版社入口",
+  "未确认",
+  "https://authors.aws.wiley.com/author-resources/Journal-Authors/Prepare/latex-template.html",
+  "按 WileyDesign.zip 归集主源、图、文献和宏包。先查具体期刊是否接受此版式。"
+ ],
+ [
+  "PO",
+  "1",
+  "通用",
+  "PLOS · 官方稿件",
+  "LaTeX",
+  "出版社入口",
+  "示例页 Other",
+  "https://journals.plos.org/plosone/s/latex",
+  "保留正文内图注，同时准备独立图文件。注意其与社区版 Quarto 许可不同。",
+  "https://www.overleaf.com/latex/templates/latex-template-for-plos-public-library-of-science-articles/wdmgcwzgvhnn"
+ ],
+ [
+  "CO",
+  "1",
+  "物理 光谱",
+  "Copernicus Publications",
+  "LaTeX",
+  "出版社示例",
+  "Other",
+  "https://www.overleaf.com/latex/templates/copernicus-publications-manuscript-preparation-template-for-latex-submissions/xmgtnrsvtptt",
+  "记录反演和校准软件版本，分别或联合说明代码和数据可用性。"
+ ],
+ [
+  "MD",
+  "1",
+  "光谱 物理 化学",
+  "MDPI · Sensors / Molecules",
+  "Word LaTeX",
+  "出版社分刊入口",
+  "未确认整包",
+  "https://www.mdpi.com/journal/sensors/instructions",
+  "按期刊下载 Word 或 LaTeX，方法在后时，结果首次出现处仍补充读者理解所需的测量条件。",
+  "https://www.mdpi.com/journal/molecules/instructions"
+ ],
+ [
+  "MP",
+  "1",
+  "光谱 物理",
+  "MDPI · Photonics / Spectroscopy Journal",
+  "Word LaTeX",
+  "出版社分刊入口",
+  "未确认整包",
+  "https://www.mdpi.com/journal/photonics/instructions",
+  "先看各刊作者须知中的 Word 文件及通用 LaTeX 入口。属于同一出版社模板体系，收录状态另查。",
+  "https://www.mdpi.com/journal/spectroscj/instructions"
+ ],
+ [
+  "AC",
+  "2",
+  "化学 光谱",
+  "Analytical Chemistry",
+  "指南",
+  "ACS",
+  "Article 等",
+  "https://researcher-resources.acs.org/publish/author_guidelines?coden=ancham",
+  "摘要 80–250 词。标题或摘要点明核心测量方法。引言保留文字，去掉 Introduction 标题，章节不编号。关键实验步骤留正文。"
+ ],
+ [
+  "JP",
+  "2",
+  "物理 化学 光谱",
+  "The Journal of Physical Chemistry A",
+  "指南",
+  "ACS",
+  "常规 Article",
+  "https://researcher-resources.acs.org/publish/author_guidelines?coden=jpcafh",
+  "摘要单段 100–200 词。标出 Introduction 等章节，准备 TOC 图。说明观测增加了哪一条有关物理过程的认识。"
+ ],
+ [
+  "JO",
+  "2",
+  "化学",
+  "The Journal of Organic Chemistry",
+  "指南",
+  "ACS",
+  "实验与表征",
+  "https://researcher-resources.acs.org/publish/author_guidelines?coden=joceah",
+  "化合物身份和纯度各需证据。按编号关联制备、产率、谱图和纯度材料。HRMS 支持分子式时仍需单独说明纯度。"
+ ],
+ [
+  "AN",
+  "2",
+  "光谱 化学",
+  "Analyst",
+  "指南",
+  "RSC",
+  "测量与谱图",
+  "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/analyst",
+  "交代原始测量准确度和不确定度。无法存入仓库时，按指南整理 IR、Raman 等的 JCAMP-DX 数据。",
+  "https://www.rsc.org/publishing/journals/analyst"
+ ],
+ [
+  "JA",
+  "2",
+  "光谱 化学",
+  "JAAS · Journal of Analytical Atomic Spectrometry",
+  "指南",
+  "RSC",
+  "原子光谱",
+  "https://www.rsc.org/publishing/publish-with-us/publish-a-journal-article/journal-of-analytical-atomic-spectrometry",
+  "主测量报告准确度，适用时给误差棒和实验不确定度，保留与精度相称的有效数字。",
+  "https://www.rsc.org/publishing/journals/journal-of-analytical-atomic-spectrometry"
+ ],
+ [
+  "SA",
+  "2",
+  "光谱 化学",
+  "Spectrochimica Acta Part A",
+  "指南",
+  "Elsevier",
+  "分子光谱",
+  "https://www.sciencedirect.com/journal/spectrochimica-acta-part-a-molecular-and-biomolecular-spectroscopy/publish/guide-for-authors",
+  "强调光谱数据或解释上的新意。摘要至多 250 词，1–7 个英文关键词。须交图文摘要及单独可编辑的 3–5 条亮点，每条含空格不超过 85 个字符。"
+ ],
+ [
+  "VS",
+  "2",
+  "光谱 化学",
+  "Vibrational Spectroscopy",
+  "指南",
+  "Elsevier",
+  "IR / Raman / NIR",
+  "https://www.sciencedirect.com/journal/vibrational-spectroscopy/publish/guide-for-authors",
+  "摘要至多 250 词，1–7 个英文关键词。鼓励提供亮点，若交为 3–5 条，每条含空格最多 85 个字符。给出振动光谱层面的解释。"
+ ],
+ [
+  "AP",
+  "2",
+  "光谱",
+  "Applied Spectroscopy",
+  "指南",
+  "Sage / SAS",
+  "Original Research",
+  "https://www.sagepub.com/docs/default-source/msg/submission-guidelines_-applied-spectroscopy_-sage-journals.pdf",
+  "采用非结构式摘要，至少 4 个关键词。原创研究通常 5000–10000 词，最多 8 图、4 表。按光谱术语和单位规范逐一定义符号。"
+ ],
+ [
+  "NT",
+  "2",
+  "通用",
+  "Nature · Summary paragraph",
+  "写法",
+  "Nature",
+  "摘要拆解",
+  "https://www.nature.com/documents/nature-summary-paragraph.pdf",
+  "背景逐步收窄至问题，用一句话讲核心发现，再说明它改变了原来的哪种认识。借鉴逻辑，篇幅按目标刊。"
+ ],
+ [
+  "PS",
+  "2",
+  "通用",
+  "Mensh & Kording · 2017",
+  "写法",
+  "PLOS Computational Biology",
+  "文章结构",
+  "https://doi.org/10.1371/journal.pcbi.1005619",
+  "全稿一项中心贡献，每个图回答一个子问题。每段交代背景、证据和这一段能得出的结论。"
+ ],
+ [
+  "PD",
+  "2",
+  "通用",
+  "Drake & Han · 2025",
+  "写法",
+  "PLOS Computational Biology",
+  "方法与结果",
+  "https://doi.org/10.1371/journal.pcbi.1013505",
+  "给每个方法写“为了检验什么，做了什么”，随后配对结果。写讨论前先列反例和局限。"
+ ],
+ [
+  "SI",
+  "2",
+  "通用",
+  "Grimm 等 · 2026",
+  "写法",
+  "PLOS Computational Biology",
+  "SI 范本见 Rule 9",
+  "https://doi.org/10.1371/journal.pcbi.1014419",
+  "补充材料独立交代问题和读法。用目录、分节与数据索引把主文图号映射至具体文件。"
+ ],
+ [
+  "EA",
+  "2",
+  "化学 光谱",
+  "Eurachem · 规划与报告方法验证",
+  "指南",
+  "Eurachem",
+  "2025 · 第 5 节有表样",
+  "https://www.eurachem.org/images/stories/Guides/pdf/MV_Guide_planning_supplement_2nd_ed_EN.pdf",
+  "先写拟用场景和预设标准，再列样品、重复、统计方法、结果与判定。仅选择任务适用的指标。",
+  "https://www.eurachem.org/index.php/publications/guides/mv"
+ ],
+ [
+  "NI",
+  "2",
+  "物理 光谱",
+  "NIST TN 1297",
+  "指南",
+  "NIST",
+  "测量不确定度",
+  "https://www.nist.gov/pml/nist-technical-note-1297",
+  "把重复测量、标定及系统误差来源写入预算。使用扩展不确定度时写覆盖因子及依据，与统计置信区间区分。"
+ ],
+ [
+  "NX",
+  "2",
+  "物理 光谱",
+  "NXoptical_spectroscopy",
+  "数据规范",
+  "NeXus",
+  "光谱元数据",
+  "https://manual.nexusformat.org/classes/applications/NXoptical_spectroscopy.html",
+  "按仪器、光路、样品、采集条件、信号和处理组织记录。可作为 SI 字段参考。"
+ ],
+ [
+  "NR",
+  "2",
+  "化学 光谱",
+  "NXraman",
+  "数据规范",
+  "NeXus",
+  "拉曼专用",
+  "https://manual.nexusformat.org/classes/applications/NXraman.html",
+  "将激发、采集、校准和处理绑定至同一谱或图像编号，映射到原始数据。"
+ ],
+ [
+  "IR",
+  "2",
+  "化学 光谱",
+  "JCAMP-DX",
+  "数据规范",
+  "IUPAC",
+  "交换格式",
+  "https://iupac.org/what-we-do/digital-standards/jcamp-dx/",
+  "按谱种选择适用格式，保留原始文件。整幅高光谱数据立方体另说明维度、坐标和波长轴。"
+ ],
+ [
+  "RM",
+  "2",
+  "光谱",
+  "Evading the Illusions · 2023",
+  "方法论文",
+  "Angewandte Chemie",
+  "微拉曼伪峰",
+  "https://doi.org/10.1002/anie.202219047",
+  "给出样品面功率、光谱分辨率、物镜与曝光，检查伪峰、热效应及背景。峰归属要有独立依据。"
+ ],
+ [
+  "MI",
+  "2",
+  "光谱 化学",
+  "Micro-Raman / micro-IR · 微塑料",
+  "方法论文",
+  "Analytical and Bioanalytical Chemistry",
+  "洁净水指南 · 2021",
+  "https://doi.org/10.1007/s00216-021-03498-y",
+  "可借鉴空白、颗粒鉴别和质量控制思路。原文针对水样，永久片应另做封片剂和基底对照，不移植阈值。"
+ ],
+ [
+  "CV",
+  "2",
+  "光谱 通用",
+  "GroupKFold 与分组验证",
+  "技术文档",
+  "scikit-learn",
+  "样本独立性",
+  "https://scikit-learn.org/stable/modules/cross_validation.html",
+  "按希望推广到的新对象设组。同一实体的重复采集和 ROI 保持同组，检查每折包含的类别。"
+ ],
+ [
+  "LK",
+  "2",
+  "光谱 通用",
+  "Common pitfalls · Data leakage",
+  "技术文档",
+  "scikit-learn",
+  "预处理泄漏",
+  "https://scikit-learn.org/stable/common_pitfalls.html",
+  "PCA、训练集均值、特征筛选等在训练折拟合。若 MSC 参考谱由数据估计，也需交代估计范围。"
+ ]
+];
+const routes=[
+ [
+  "显微高光谱与纺织品分类",
+  "Microscopic hyperspectral imaging for specimen-level classification of [textile classes]",
+  "同一块布的各个区域可能共享纹理与照明。模型换到另一块布时，还能认出纤维类别吗？",
+  "When training and test spectra come from the same specimen, a classifier may exploit specimen-specific texture.",
+  "whether [spectral or spatial feature] distinguishes [classes] in previously unseen specimens",
+  "[N] independently sourced textile specimens representing [K] classes. For each specimen, we recorded [fields] fields of view and delineated [regions] regions of interest (ROIs) using [rule]",
+  "an independent specimen identified by [group key]. We obtained reference labels from [independent method or provenance] and recorded [uncertain or mixed labels]",
+  "高光谱立方体、样本、视场、ROI、像素分列计数。若每类只有一块布，写清只能评估同样本内的重复性。",
+  "Hyperspectral acquisition and reflectance correction",
+  "We recorded [wavelength range] at [sampling interval] with a spectral resolution of [value, criterion]. We imaged [white reference] and [dark reference] at [frequency] and calculated [signal] using [equation and invalid-pixel rule].",
+  "补充光源、角度、物镜、像元物方尺寸、积分时间、增益与白板校正维度，交代饱和、坏点和小 ROI 的处理。",
+  "Grouped validation and model fitting",
+  "We assigned all observations from each [specimen or batch] to the same outer fold. Within each training set, we fitted [learned transforms] and selected [settings] by [inner validation]. We aggregated ROI predictions by [rule] before scoring each specimen.",
+  "若目标是新布样，按实体分组。PCA、由数据估计的 MSC 参考谱和选带在训练折内拟合。未做到时写明局限并重新验证。",
+  "Direct spectra",
+  "[Feature set]",
+  "[macro F1 score]",
+  "On the same held-out specimens, [model] achieved a macro F1 score of [value], compared with [value] for [baseline]. The most frequent confusion involved [class pair] ([count] of [total errors], Fig. 3).",
+  "Holding the ROI masks fixed, we varied [pixel retention rule] and measured changes in both [spectral deviation] and [specimen-level score].",
+  "若评估亮度截尾，可配对比较保留 100%、90%、80% 的结果。分别报告谱形偏移和分类误差，别把候选比例写成最优值。",
+  "a change in [spectral band] associated with [material property]",
+  "a dependence on weave, specimen brightness or acquisition batch",
+  "Classification scores alone do not establish fiber mass fractions. Quantification would require [independent mixtures and reference measurements].",
+  "成分标签来自何处？在同样划分下，原始光谱基线、纹理对照和融合方法如何比较？哪些混纺或跨设备条件还没测？",
+  "sample ID, source, class, acquisition, ROI mask, fold, reference label and out-of-fold prediction",
+  "光路及分组示意图 / 原始与校正谱及离散度 / 同一划分下的逐样本预测和混淆 / 截尾敏感性、织纹与错误案例",
+  "CV LK AN QE"
+ ],
+ [
+  "微塑料永久片与颗粒识别",
+  "Particle-level identification of [polymers] on mounted slides by [spectral imaging method]",
+  "封片剂与玻片也可能产生谱带。把整张载玻片留出后，模型识别的还是单颗粒的聚合物信息吗？",
+  "Identifying [polymers] in mounted particles requires distinguishing the particle signal from the optical response of the slide and mounting medium.",
+  "whether [bands or imaging method] resolve polymer identity across [particle sizes and slide batches]",
+  "[N] independently prepared slides containing [particle count] particles of [polymers]. We measured [size definition] by [method] and documented the source and mounting medium for each slide",
+  "[slide, preparation batch or independent source]. Particle identity was established by [reference technique and matching rule]",
+  "若使用研磨粉末永久片，先核实实测粒径、来源与封片剂。粒径范围、可见颗粒数和独立制片数分开写。",
+  "Particle localization and spectral controls",
+  "We recorded [spectral range and resolution] with [objective and sampling]. We registered the channels using [fiducials] and measured [registration error] in object space. We compared particle spectra with [bare-slide and mounting-medium controls].",
+  "分别报告像素尺寸、物方采样、实测分辨能力及通道偏移。若没有空白片，说明背景来自哪里、哪些混杂无法排除。",
+  "Reference matching and independent evaluation",
+  "We matched [particle masks] to [reference measurements] using [criterion]. We set the rejection threshold on [development set] and evaluated [held-out units] with all particles from the same [group] kept together.",
+  "逐颗粒识别才报告颗粒结果。若标签只在载玻片层面，限制主张范围。按粒径分层列出漏检、错配和拒识。",
+  "[reference workflow]",
+  "[imaging workflow]",
+  "[particle recall]",
+  "Of [N] reference particles, [detected] were detected, [matched] were matched to a reference and [correct] were correctly identified under [counting rule] (Fig. 3).",
+  "Across [size bins], [error] varied by [amount]. The same analysis on [blank regions] yielded [false-positive count per area].",
+  "给每种比率标明分母，报告未匹配颗粒。重复颗粒存在片内相关性，区间估计需保留制片或来源层级。",
+  "polymer-dependent absorption in [band]",
+  "mounting-medium absorption, partial-volume mixing or residual misregistration",
+  "The evidence covers [mounting preparation and size range]. Performance on environmental particles with [weathering or contamination] remains [status].",
+  "纯样研磨粉末与自然老化颗粒是不同总体。仅测试永久片时，不把结论扩展至未经处理的环境样品。",
+  "slide ID, batch, particle ID, size, mask, reference, match distance, decision and rejection flag",
+  "装片结构和空白对照 / 配准误差及颗粒掩膜 / 聚合物参考谱与预测 / 按粒径和制片批次统计的失败案例",
+  "MI NX S CV"
+ ],
+ [
+  "SiN 超透镜与光谱器件",
+  "[Optical function] of a silicon nitride metalens array for [spectral imaging task]",
+  "设计指标能否在同一视场、同一波长和同一效率定义下验证？对最小目标的成像能力由什么决定？",
+  "Resolving [target] across [wavelengths] requires control of [aberration or channel crosstalk] at [field position].",
+  "how [design variable] affects [focusing or imaging metric] across [operating range]",
+  "[N] independently [fabricated devices or simulated designs] with [geometry]. We specified [material dispersion and source], [substrate] and [geometric constraints]",
+  "[device, wafer or simulated configuration]. We defined the reference design by [matched aperture, focal length and illumination]",
+  "先标明研究属于设计、仿真、加工还是实测。SiN 膜厚、线宽、间距、基底和折射率没有可靠记录时留空。",
+  "Design model and optical characterization",
+  "We modeled [geometry] with [solver and version] using [boundary conditions, source and mesh]. We evaluated convergence by [criterion]. For optical tests, [instrument] recorded [observable] at [wavelengths, angles and polarizations].",
+  "仿真专稿删去实测句。器件稿补加工偏差、物镜与传感器响应、测量平面和光功率标定。分开写超透镜聚焦与滤波器透射。",
+  "Metric definitions and matched comparisons",
+  "We defined [efficiency] as [power in a specified region] divided by [reference power]. We compared [designs] at identical [conditions] and quantified [spot width, field dependence or registration error] using [criterion].",
+  "明确焦斑半高全宽与光谱通带半高全宽各自的横轴。像元采样、实际分辨率和理论衍射尺度分别报告。",
+  "reference design",
+  "proposed design",
+  "[efficiency, %]",
+  "At [wavelength and field], the model predicted [quantity]. The corresponding [measurement or independent simulation] yielded [value] under [matched conditions] (Fig. 3).",
+  "Varying [fabrication tolerance or incidence angle] over [range] changed [metric] by [value]. The limiting condition was [case].",
+  "只有仿真时写 predicted 或 simulated。设计点结果、全视场结果和真实样品任务的证据分层展示。",
+  "the predicted phase response of [structure]",
+  "material dispersion, fabrication bias or detector response",
+  "The reported metric describes [tested optical function]. Its effect on [downstream identification] requires a separate evaluation with [target specimens].",
+  "聚焦效率提高能否解释识别性能？两者之间还需要样品成像、通道配准和独立识别结果。",
+  "device ID, design dimensions, measured dimensions, dispersion source, solver input, calibration and test condition",
+  "光路与设计自由度 / 网格收敛和相位响应 / 实测与仿真在同一条件下对照 / 容差、视场及真实样品表现",
+  "O S LAM NI"
+ ],
+ [
+  "Raman、红外与峰归属",
+  "[Variable]-dependent changes in the [vibrational band] of [material] measured by [spectroscopic technique]",
+  "峰位或峰形变化能否超出校准漂移、基线和拟合带来的变化？哪项独立证据能支持归属？",
+  "Interpreting the [band] in [material] requires separating changes in [molecular environment] from [overlap or instrument drift].",
+  "whether [perturbation] changes [position, width or area] of [band] relative to [reference]",
+  "[N] independent preparations of [material] under [conditions]. We collected [spectra] at [positions] for each preparation and recorded [temperature or pressure history]",
+  "[preparation or loading cycle]. We verified sample identity using [reference] and tracked [control band or calibrant]",
+  "写明新制样、重复测点与同点累积各有多少。高压实验另记录压力标尺、介质、升降压路径和回程谱。",
+  "Spectral acquisition and calibration",
+  "We acquired [Raman or infrared] spectra over [range and units] at [measured resolution]. We calibrated the axis with [standard] and monitored [drift]. We obtained [background] under [matched conditions].",
+  "拉曼列激光波长、样品面功率、物镜 NA、积分与累积。红外列 ATR 或透射、晶体或光程、分辨率、扫描次数、背景和窗函数。",
+  "Band fitting and assignment",
+  "We applied [ordered corrections] to [raw signal]. We fitted [window] with [line shape and constraints] and evaluated [residual criterion]. We assessed the assignment against [reference spectrum, calculation or independent probe].",
+  "保留原谱和拟合残差。报告峰位、半高全宽和面积各自的单位与不确定度。重叠峰列竞争归属和出处。",
+  "[reference state]",
+  "[perturbed state]",
+  "[position, cm⁻¹]",
+  "The band near [position] shifted by [signed value and unit] relative to [reference]. The calibration check showed [drift and uncertainty] over the same period (Fig. 3).",
+  "Changing [baseline or peak model] altered the estimated shift by [value]. The residuals showed [structure or lack of structure] in [window].",
+  "若讨论拐点，比较单段、分段和可替代模型，给出区间。仅有斜率变化时，不直接断言晶体结构相变。",
+  "a change in [bonding environment or symmetry] predicted by [model]",
+  "local heating, stress, fluorescence or unresolved overlapping modes",
+  "The spectral observations constrain [interpretation]. Distinguishing [candidate assignments] requires [independent test].",
+  "弱峰出现时先核对原谱、空白、校准和功率依赖。振动归属可用 consistent with，保留尚未排除的解释。",
+  "preparation ID, condition, band position, width, area, uncertainty, tentative assignment, basis and residual file",
+  "原谱与空白 / 代表峰拟合与残差 / 参数随条件的变化与区间 / 竞争归属、模型或循环验证",
+  "RM NR IR JP"
+ ],
+ [
+  "分析化学与定量校准",
+  "Quantification of [analyte] in [matrix] by [measurement method] over [working range]",
+  "给出目标浓度区间与用途后，独立样品上的偏差和精密度是否满足实际需要？",
+  "Decisions about [application] depend on reliable measurements of [analyte] in the presence of [interferent or matrix effect].",
+  "whether [method] meets [specified performance criterion] across [matrices and concentration range]",
+  "[N] independent [samples or batches] spanning [range and units]. We prepared [standards, blanks and controls] from [sources] and determined reference values using [method]",
+  "[separately prepared sample or source batch]. We recorded [purity, traceability and reference uncertainty]",
+  "将配标、方法开发、独立质控与真实样品分开。标明加标在前处理前还是后完成，区分回收与基体效应。",
+  "Sample preparation and signal measurement",
+  "We processed [sample amount] by [procedure and dilution] and measured [response] under [instrument settings]. We evaluated [matrix effect] with [blank, matched standard or interference series].",
+  "主文保留关键操作、内标、空白扣除和测量顺序，补件给出批号、稳定性和原始响应。按任务选用检出限或定量限。",
+  "Calibration and validation",
+  "We fitted [response model and weighting] on [calibrators] over [range]. We inspected [residuals] and evaluated bias and precision on [independent specimens] against [criterion and source].",
+  "报告自变量、因变量、单位、加权、反算、范围及残差。若估计 LOD 或 LOQ，给公式、方差来源、重复数及低水平验证。",
+  "reference method",
+  "candidate method",
+  "[bias, unit]",
+  "At [level], [method] yielded [estimate] against [reference value], with a bias of [value and interval]. The largest deviation occurred in [matrix] (Fig. 3).",
+  "Across [days, operators or lots], [precision measure] ranged from [low] to [high]. At [level], [interferent] changed the response by [amount].",
+  "把接受标准与实际结果并排。校准相关系数不代表独立预测误差，重复性和中间精密度分开写。",
+  "a change in analytical response caused by [chemical process]",
+  "matrix effects, drift or unequal extraction recovery",
+  "The verified working interval is [range] for [matrices]. Extrapolation to [untested levels] requires [additional validation].",
+  "若拟定量混纺纤维质量分数，需要独立已知配比样与参考值。只报告分类置信度时，不能换算为含量。",
+  "sample ID, matrix, nominal level, reference value, measured value, recovery, bias, run, acceptance limit and decision",
+  "前处理与质控方案 / 校准曲线及残差 / 独立样品对照与偏差 / 浓度和基体分层的失效边界",
+  "EA AC AN NI"
+ ],
+ [
+  "物理机制与模型判别",
+  "Testing [physical mechanism] through the [control variable] dependence of [observable] in [system]",
+  "两个模型分别预言什么可观测差异？在哪个条件下，测量精度足以区分二者？",
+  "Models of [phenomenon] predict different responses of [observable] when [control variable] approaches [regime].",
+  "which predictions of [model A] and [model B] are compatible with [observable] over [range]",
+  "[N] independent [systems, realizations or experimental runs] under [boundary and initial conditions]. We varied [factor] while holding [controls] fixed",
+  "[realization or run]. We obtained [external parameter] from [independent measurement or source]",
+  "理论稿将制样改为模型、假设、变量与边界条件。区分模型输入、由数据拟合的参数和独立预测量。",
+  "Predictions and observables",
+  "Under [assumptions], [governing relation] predicts [dependence and units]. The competing model instead predicts [distinct observable change]. We evaluated the observable by [measurement or numerical method].",
+  "引入方程后逐一给出符号、量纲、边界条件、近似及极限情形。只有数值求解时，说明步长、收敛和守恒检验。",
+  "Model comparison and uncertainty",
+  "We estimated [parameters] using [data and objective function] and compared predictions on [independent regime] using [criterion]. We propagated [uncertainty sources] to [observable] by [method].",
+  "给出拟合域和检验域，比较参数数量、残差与可辨识性。控制参数与多个因素共变时避免作唯一因果归属。",
+  "[model A]",
+  "[model B]",
+  "[prediction error]",
+  "The models differed most at [condition], where [observable] was [estimate and unit] and the two predictions were [values] (Fig. 3).",
+  "Under [perturbation or limiting condition], [response] changed by [amount]. The residuals varied systematically with [control] over [range].",
+  "如果模型无法区分，给出当前测量精度下允许的范围。单列理论预测、数值模拟和实验观测。",
+  "[mechanism] under the assumptions of [model]",
+  "[alternative process] with a similar dependence on [control]",
+  "The discriminating prediction concerns [observable and domain]. Outside [range], [assumption] must be tested separately.",
+  "把“与模型相容”和“排除替代模型”分开写。明确下一次可区分二者的测量，而非笼统提出后续研究。",
+  "run ID, fixed parameters, fitted parameters, uncertainty, observed response, predicted response and residual",
+  "竞争模型和预测 / 装置或数值收敛 / 可区分区间的结果及残差 / 极限与敏感性检验",
+  "R I Q NI"
+ ],
+ [
+  "化学合成与结构表征",
+  "[Transformation or preparation] of [compound or material] and its effect on [measurable property]",
+  "目标结构和纯度各由什么证据支持？排除残余试剂或形貌改变后，性能差异是否仍保留？",
+  "Relating [structural feature] to [property] requires isolating its contribution from [impurity, morphology or preparation history].",
+  "how [change in preparation or structure] affects [property] in [compound series]",
+  "[N] independent batches of [compound IDs] from [starting materials]. We tracked [purity and source] and used [comparison compound] as a control",
+  "[independent synthesis batch]. We linked each batch to [product ID, purification record and characterization file]",
+  "逐批分开列出投料、分离产率、纯度和性能测定。关键对照与样品保持相同纯化、处理及测量条件。",
+  "Preparation and characterization",
+  "We prepared [compound ID] by [procedure, stoichiometry, conditions and workup]. After [purification], we obtained [mass and isolated yield]. We assessed identity by [evidence] and purity by [independent measurement].",
+  "按实际工作填写。小分子可列 NMR 频率、溶剂、化学位移、峰形、耦合及积分，HRMS 写明离子、理论和实测 m/z。材料稿换成适用表征。",
+  "Structure and property comparison",
+  "We compared [property] across [series] under [fixed conditions]. We evaluated the contribution of [confounder] by [negative control, matched analogue or perturbation].",
+  "区分转化率、选择性、分离产率和纯度。结构判断、材料组成和机理推断各用直接相关的证据。",
+  "[control material]",
+  "[target material]",
+  "[property, unit]",
+  "For [compound ID], [signal] supported [structural assignment], whereas [independent assay] gave [purity with basis]. The corresponding [property] was [value] (Fig. 3).",
+  "Across [independent batches], [property] varied by [amount]. Under [control condition], we observed [effect and precision].",
+  "若性能只测试代表批次，说明选择理由和批次局限。纯度证据与分子式证据分别给出处。",
+  "a contribution from [structural feature] to [property]",
+  "differences in impurities, morphology or sample history",
+  "The comparison covers [compound series and conditions]. The proposed pathway remains [status] pending [discriminating evidence].",
+  "结构与性能同步变化只支持关联。若缺少动力学、中间体或干预证据，将反应机理写成可检验的假设。",
+  "compound ID, batch, preparation, yield basis, purity method, spectrum or chromatogram, property and source file",
+  "结构与路线 / 身份和纯度的独立证据 / 对照化合物的性质 / 批次稳定性及替代机理",
+  "JO ACS BO BN"
+ ]
+];
+
+const settings=[
+['textile authentication','specimen-level generalization','microscopic hyperspectral imaging','[fiber classes]','[spectral feature]','Textile sorting requires reliable identification of [fiber classes] across fabrics with different weaves.','[n] independent textile specimens','[feature sets] on identical specimen-level splits','[classifier and version] for specimen-level prediction','raw or corrected spectra','[model parameters]','fabric sources and acquisition batches','specimen-level error and the confusion between [classes]'],
+['microplastic identification','particle-level validation','[spectral method]','mounted particles','[polymer class]','Reliable particle counts depend on distinguishing polymers from the surrounding mounting medium.','[n] slides from [batches]','[particle signal] against [blank and polymer references]','a particle-level spectral matching model','[reference spectra]','[decision threshold and mask rule]','particle sizes and mounting conditions','missed particles and incorrect polymer assignments'],
+['spectral imaging','[design principle]','silicon nitride metalenses','[target]','[optical metric]','[Imaging task] requires [spatial criterion] across [wavelength interval].','[devices or simulated designs]','[design] against a matched optical reference','an electromagnetic model of the metalens array','[dispersion and incident field]','[geometry and material parameters]','wavelengths, field angles and fabrication tolerances','spot width and focusing efficiency'],
+['vibrational spectroscopy','[molecular process]','[Raman or FTIR]','[sample]','[band assignment]','[Molecular process] can be probed through the vibrational response of [system].','[n] preparations at [conditions]','[band feature] against [calibrant or independent probe]','a model of the vibrational response','[spectral window and baseline]','[line-shape parameters]','experimental perturbations and alternative fit windows','band position, width and residual structure'],
+['quantitative analysis','[matrix effect]','[analytical method]','[analyte]','[working range]','[Decision] requires measurements of [analyte] at [levels] in [matrix].','[n] independent matrix samples','[method] against [reference procedure]','a calibration model for the analytical response','[calibrators and blanks]','[regression coefficients and weights]','matrix types and concentration levels','bias, precision and the pattern of residuals'],
+['[phenomenon]','[competing mechanism]','[physical model]','[system]','[observable]','[Physical process] determines [observable] in [regime of interest].','[n] independent realizations','the predictions of [models] under [conditions]','a numerical representation of [governing law]','[initial and boundary conditions]','[material parameters]','control variables and boundary conditions','[observable] and deviations from the limiting solution'],
+['[compound family]','[structural feature]','[preparation method]','[measurement]','[property]','[Application] depends on controlling [property] in [material class].','[n] independently prepared batches','[target] and [control material] under [matched conditions]','a model relating [structure] to [property]','[structural inputs]','[electronic or kinetic parameters]','substituents, conformations or processing conditions','[measured property] and residual differences between analogues']
+];
+function sentences(idx){
+ const a=routes[idx],x=settings[idx];
+ return [x[5],a[3],'It remains unclear '+a[4]+'.',idx===0?'We acquired microscopic hyperspectral images of [n] independent specimens and held out entire specimens for testing.':'We examined '+x[6]+' using [method and distinct feature of the design].',idx===0?'We compared [feature set] with a direct spectral baseline on identical test specimens.':'To isolate [factor], we compared '+x[7]+'.','Relative to [reference], [primary outcome] changed by [signed estimate, unit and uncertainty] under [conditions].','Together with [control result], this finding supports [specific interpretation or use] within [tested range].'];
+}
+
+
+const byId=Object.fromEntries(DB.map(x=>[x[0],x]));
+const kind=['许可明确','其他模板','写作与规范'];
+const journal={none:'通用研究论文',AC:'Analytical Chemistry',JP:'J. Phys. Chem. A',SA:'Spectrochimica Acta A',VS:'Vibrational Spectroscopy',AP:'Applied Spectroscopy',AN:'Analyst',JA:'JAAS',JO:'J. Org. Chem.',O:'Optica 期刊通用稿'};
+const baseRule='按原创研究长文起草。先确认目标刊文章类型、摘要和图表限制，再套用其最新格式。';
+const wrule=j=>j==='none'?baseRule:byId[j][8];
+function pages(idx,j='none',tips=true,si=true,mod=true,theory=true){
+ const x=settings[idx];
+ const a=routes[idx], ps=[[]];
+ const page=()=>ps.push([]);
+ const put=(style,t)=>ps[ps.length-1].push([style,t]);
+ const h=t=>put('Heading1',t),b=t=>put('Heading2',t),p=t=>put('Normal',t),s=t=>put('Small',t),c=t=>put('Caption',t),note=t=>{if(tips)put('Guide',t)},tb=t=>put('table',t);
+ const isAC=j==='AC',caps=a[25].split(' / ');
+ note('SCI 论文写作模板　　'+a[0]+'　　／　　'+journal[j]);
+ put('Title',a[1]);
+ s('[Author names and affiliation markers]     [Corresponding author and email]');
+ s('[Department, institution, city, country]     [ORCID if requested]');
+ note('使用　另存后替换方括号，按实情改写示例。中文段落采用“写作提示”样式，定稿时删除。'+(j==='none'?'网页可切换研究方向或导出无提示版。':wrule(j)));
+ note('拟题　先列对象、创新、方法、研究内容和发现，再选最能区分本文的两三项。上方为示例，也可试写下面的两种标题。');
+ note('方法型　[Distinctive method] for [task] in [material or system]');
+ note('发现型　[Factor] changes [observable] in [system] under [condition]　有充分证据再用方向性动词。');
+ h('Abstract');
+ note('七句起草　先写约 150 词，压成一段。按目标刊调整篇幅、句数与结构。');
+ p(sentences(idx).join(' '));
+ note('第 1 句交代应用或科学背景。第 2–3 句落到影响判断的关键问题和待检验目标。第 4–5 句写做法、独特之处与关键对照。第 6–7 句给出定量结果和有边界的结论。');
+ b('Keywords');
+ s(x.slice(0,5).join(', '));
+ note('先拟 5 个可检索词，覆盖对象、方法、现象和用途。按期刊数量要求增删，避免只做标题拆词。');
+ note('写完回看　'+a[2]+' 摘要末句应能直接回答这个问题。');
+ page();
+ if(!isAC)h('Introduction');
+ note('第一段　从领域需求收窄到具体难题，再说明哪个控制因素妨碍判断，以及解决它为何重要。');
+ p('[Application or physical question] depends on [specific capability]. In [system], [factor] changes [observable], making [decision] difficult under [condition]. Resolving this uncertainty would allow [specific benefit].');
+ note('第二段　按问题归纳两条研究路线，肯定各自解决了什么，再指出与本文创新直接相关的空缺。多个问题可各写一段，避免逐年、逐人罗列。');
+ p('[Approach A] resolves [part of the problem] under [conditions] [references]. [Approach B] extends this capability to [new regime] [references]. However, [shared design constraint] leaves [factor] confounded with [alternative]. This prevents [specific inference].');
+ note('第三段　用目标、区别于前人的设计、关键工作和主要发现回应空缺。比摘要多解释一步，尤其要指出新增对照为何能回答问题。');
+ p('Here we tested '+a[4]+'. We introduced [specific change] to distinguish [hypotheses] and compared '+x[7]+'. We found [principal finding], which [implication for the question].');
+ if(theory){
+ h('Theoretical basis and proposed approach');
+ note('理论或方法创新可保留本节。若只采用成熟方法，把依据并入实验部分。先写经典方法的能力，再定位失效假设，交代改进过程和可检验的新预测。');
+ p('The [established model] describes [observable] through [relation and citation]. It accounts for [known effect] when [assumption] holds. In [new regime], [specific observation] challenges this assumption.');
+ p('We retained [valid component] and replaced [term or operation] with [modification] to account for [factor]. The revised relation predicts [measurable contrast] under [condition], whereas the original predicts [alternative].');
+ c('[Governing relation or transformation]                                      (1)');
+ s('Here, [symbol] denotes [quantity and unit]. Equation (1) reduces to [known limit] when [condition].');
+ note('若创新仅在验证设计，说明原有比较遗漏了什么和新设计能检验什么，不虚构新理论或方程。');
+ }
+ page();h(isAC||j==='JO'?'Experimental Section':j==='JP'?'Methods':'Materials and methods');
+ note('实验按三段组织。若期刊分设方法和结果，第三段移至 Results 开头。纯理论稿用系统定义和求解设置替代实验操作。');
+ b(idx===5?'System and independent realizations':idx===2?'Design and reference conditions':'Samples, apparatus and measurement conditions');
+ p('We studied '+a[5]+'. The unit of analysis was '+a[6]+'. Figure 1 summarizes [design and controls].');
+ note('第一段　'+a[7]);
+ p(a[9]);note(a[10]);
+ b('Design and procedures');
+ p('To test [hypothesis], we varied [factor] across [levels] while keeping [conditions] fixed (Table 1). Compared with [prior protocol and citation], we changed [step] because [reason]. We performed [steps in order] and recorded '+a[16]+'.');
+ note('第二段　列组别、变量、固定条件、独立样本与技术重复，说明操作顺序、排除规则及与既有实验的差别。');
+ c('Table 1. Experimental design and replication.');
+ tb([['Group / factor','Fixed settings','Units / repeats','Readout'],['[reference, level]','[conditions]','[n] / [r]','[quantity, unit]'],['[test, level]','[conditions]','[n] / [r]','[quantity, unit]']]);
+ c('Figure 1. [System and measurement design]. (a) [Object and scale]. (b) [Acquisition]. (c) [Controls and units].');
+ note('图 1　'+caps[0]+'。第三段在结果节交代观测、趋势与例外，解释可集中写在讨论节。');
+ if(!mod){b(a[11]);p(a[12]);note(a[13]);}
+ if(mod){page();
+ h(idx===0?'Model development and validation':'Numerical model and validation');
+ note('五段任选适用内容。物理仿真写方程、材料和边界，光谱分类写数据输入、训练、验证与误差。未建模时删去本节，保留必要的分析方法。');
+ b('Model definition');
+ p('We implemented '+x[8]+' in [software and version]. The model maps '+x[9]+' to [output] through [equations or processing steps]. Relative to [baseline], it changes [specific component].');
+ note(idx===0?'第一段　画出光谱到特征再到样品预测的路径，写明每一步的数据粒度。':'第一段　交代软件、建模范围、假设、本构或响应关系、初始与边界条件，以及模型新增的能力。');
+ b('Parameters and calibration');
+ p('We obtained [fixed inputs] from [source]. We estimated '+x[10]+' on [calibration data] by minimizing [objective] within [bounds]. We quantified sensitivity to [uncertain parameter] using [method].');
+ note('第二段　逐项区分实测值、文献值、拟合值和假设值。写明单位、范围、标定样本、选择依据与不确定度。');
+ b(a[11]);p(a[12]);note('第三段　'+a[13]);
+ p(idx===0?'We checked that [group key] did not overlap between training and test sets. We evaluated [metric] on [held-out units] using [matched baseline].':'We checked numerical accuracy against [benchmark or limiting solution]. For validation, we compared [prediction] with [independent observation] using [error measure and criterion].');
+ b(idx===0?'Comparisons and sensitivity tests':'Simulation cases and procedures');
+ p('We varied '+x[11]+' over [specified levels]. We held [controls] fixed, repeated [procedure] for [replicates or tolerances] and recorded '+x[12]+'.');
+ note('第四段　列工况或消融方案、执行顺序与停止条件。第五段写在下页结果中。数值收敛、参数标定和独立验证回答不同问题，未做的验证须写清。');
+ }
+ page();h('Results');
+ b('Experimental observations and measurement quality');
+ p('To establish [measurement quality], we examined [reference and control]. Across [n independent units], [quality metric] was [estimate and spread] under [conditions] (Fig. 2). This sets [a detection or interpretation limit] for the comparison below.');
+ note('实验第三段　从图中提取变化方向、幅度与例外。若与前人结果不同，先检查测量条件是否可比。');
+ b('[Direction and magnitude of the main effect]');
+ p(a[17]+' The difference in '+a[16]+' was [signed estimate with unit] ([interval and level], Table 2).');
+ c('Table 2. '+(idx===0?'Specimen-level performance on matched test splits.':'Primary comparison under [matched conditions].'));
+ tb([['Condition','Independent n',a[16],'Uncertainty'],[a[14],'[n]','[estimate]','[type and value]'],[a[15],'[n]','[estimate]','[type and value]'],['Difference','[basis]','[signed value]','[interval]']]);
+ s('The difference is [test minus reference]. Each unit represents [definition]. Intervals were calculated by [method].');
+ note((mod?'模型第五段　选择最有解释力的观测量，结合实测与预测偏差说明模型在哪些条件下有效。':'')+'对应样本按配对关系估计差值区间，注明相对变化、绝对变化或百分点。');
+ b('[Condition under which the effect changes]');
+ p(a[18]+' Under [boundary condition], [outcome and uncertainty] (Fig. 4).');
+ note(a[19]);
+ c('Figure 2. [Measurement quality]. (a) [Raw evidence]. (b) [Derived quantity]. Points represent [units]. Lines indicate [fit or summary]. Error bars show [definition] for [n] independent [units].');
+ note('图 2　'+caps[1]+'。图 3　'+caps[2]+'。说明误差棒类型、置信水平、区间算法和独立单位。');
+ page();h('Discussion');
+ b('What the comparison establishes');
+ p('The main finding is [specific answer to the question] for [system and range]. Relative to [closest study and citation], the observed [quantity] differs by [value and unit] under [comparable conditions]. The difference matters for [concrete decision] because [reason].');
+ note('由图中变化提炼规律，再解释机理。比较文献前对齐条件、分母和指标。按刊规可把这些讨论并入相应实验或模拟结果。');
+ b('Interpretation and competing explanations');
+ p('The response is consistent with '+a[20]+'. An alternative explanation is '+a[21]+'. Under that explanation, [control] would yield [prediction]. We observed [control result] (Fig. 3), which [supports, weakens or leaves unresolved] this interpretation.');
+ note(a[23]);
+ b('Limits of the inference');
+ p('The largest discrepancy occurred in [case] (Fig. 4). [Specific limitation] may affect [quantity] through [reason]. '+a[22]);
+ c('Figure 3. [Main comparison]. (a) [Matched reference and test results]. (b) [Deviations by condition]. Symbols denote [groups]. Error bars indicate [definition].');
+ c('Figure 4. [Boundary case]. [Failure or sensitivity] by [factor]. Each point corresponds to [independent unit]. [Criterion] defines the boundary.');
+ note('图 4　'+caps[3]+'。若没有独立的第四幅图，合并面板并同步修改图注和正文引用。');
+ h('Conclusions');
+ p('We tested '+a[4]+' by [distinctive approach]. The evidence supports [main answer].');
+ s('(1) Relative to [reference], [outcome] changed by [magnitude and unit] under [conditions].');
+ s('(2) [Control result] supports [interpretation] while leaving [alternative] unresolved.');
+ s('(3) Within [validated range], [finding] informs [specific decision or next test].');
+ note('先总述，再列 3–5 条简短发现。只保留有独立信息的结论，不凑数。单一工况的结果保留边界，不外推。若期刊要求连续段落，合并表述。');
+ page();if(si){h('Supporting information');
+ p('[File name and format] contains [extended method], [control data] and [additional analyses] supporting [specific figures or tables]. [Data file] provides [variables and readme].');
+ note('附件　文中应在需要的位置引用具体 Fig. S1 或 Table S1。若期刊要求分件，最后一页另存。');}
+ h('Data and code availability');
+ p('[Data types] are [actual access status] at [repository, persistent identifier or access route]. [Analysis code and version] is [access status]. [Restrictions, scope and reason, if applicable].');
+ note('记录可公开范围、版本、运行入口和环境。数据未入库时如实描述，删除无效链接和无法兑现的承诺。');
+ h('Author contributions');
+ p('[Initials] contributed to [verified roles]. [Initials] performed [specific work]. [Supervision and review roles, if applicable].');
+ h('Funding and acknowledgments');
+ p('[Funder, award number and role, if any]. [Facilities, technical help and permissions, as applicable].');
+ h('Competing interests');
+ p('[Statement confirmed by all authors under the target journal policy].');
+ note('根据实际情况和期刊规则补充伦理、许可与 AI 使用声明。核对作者顺序、基金号及利益关系，不要默认填写“无”。');
+ h('References');
+ p('[Authors]. [Article title]. [Journal] [Year], [Volume], [pages or article number]. [Verified DOI].');
+ s('[Creators]. [Dataset or software title]. [Repository], [version], [year]. [Persistent identifier].');
+ if(['SA','VS','JP','AC'].includes(j))note('另备材料　'+(j==='SA'||j==='VS'?'把一个可量化发现、一个关键对照和一个适用范围各写成一句英文。按期刊要求单独交亮点或图文摘要。':'单独核对 TOC 图尺寸和内容，图中标出研究对象、可观测量和主发现。'));
+ note('文献　按研究问题找主流期刊、代表团队和竞争路线的原始论文。逐条核对作者、题名、年份、DOI 及支持该句的页码或图号，按目标刊排版。');
+ note('时效　近五年文献 [篇数] / 全部文献 [篇数] = [比例]。可将 80% 作为补检提示，具体取舍取决于研究问题。保留必要的经典理论、原始方法、标准和反例。');
+ if(si){page();put('Title','Supporting Information');s('For “[Title of the main article]”');s('[Authors and affiliations]     [Contact email]');
+ note('按需拆分为附件。若目标刊自动生成封面，去掉上方重复信息，按其补件模板调整标题和编号。');
+ h('S1. Samples, settings and calibration');
+ p('We provide [sample or model manifest] and [instrument configuration or simulation input]. The calibration record links each [run] to [standard, date, correction and acceptance criterion].');
+ note('基础字段　'+a[24]+'。');
+ c('Table S1. Traceability of observations and analysis inputs.');
+ tb([['Record','Source / group','Condition','Linked file'],['[ID]','[unit and batch]','[value, unit]','[path or DOI]'],['[control ID]','[reference]','[value, unit]','[path or DOI]']]);
+ h('S2. Processing and sensitivity analyses');
+ p('The analysis started from [input and units]. We applied [operations in order, parameters and software versions]. We repeated [comparison] after changing [one assumption] while keeping [other settings] fixed.');
+ c('Figure S1. [Control or sensitivity analysis]. Panel (a) shows [input]. Panel (b) shows [output and uncertainty]. The comparison relates to [figure in the main text].');
+ note('补充对照　按输入、固定条件、唯一改变的因素、输出和结论列明。标识预先设定的方案与看过数据后增加的探索分析。');
+ h('S3. Reproduction of the main figures');
+ p('To reproduce [figure or table], use [input identifier] with [script or procedure, version and settings]. The output [file name] contains [columns, units and missing-value codes].');
+ s('Supplementary references    [Complete sources for procedures or data cited only in this supplement, if permitted].');
+ note('最后复核　逐项搜索左右方括号、写作提示和未替换图号。对齐摘要、表 2 和结论中的数值、单位与样本数。');}
+ return ps;
+}
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;');
+const xml='<?xml version="1.0" encoding="UTF-8" standalone="yes"?>';
+const wns='http://schemas.openxmlformats.org/wordprocessingml/2006/main',rel='http://schemas.openxmlformats.org/officeDocument/2006/relationships';
+function sty(id,name,sz,bold,bef,aft,more='',font='Times New Roman'){
+ return '<w:style w:type="paragraph" '+(id=='Normal'?'w:default="1" ':'')+'w:styleId="'+id+'"><w:name w:val="'+name+'"/>'+(id=='Normal'?'':'<w:basedOn w:val="Normal"/>')+'<w:next w:val="Normal"/><w:qFormat/><w:pPr>'+((bold||id=='Caption')?'<w:keepNext/>':'')+'<w:keepLines/><w:widowControl/><w:spacing w:before="'+bef+'" w:after="'+aft+'" w:line="262" w:lineRule="auto"/>'+more+'</w:pPr><w:rPr><w:rFonts w:ascii="'+font+'" w:hAnsi="'+font+'" w:eastAsia="Microsoft YaHei" w:cs="'+font+'"/>'+(bold?'<w:b/>':'')+'<w:color w:val="000000"/><w:sz w:val="'+sz+'"/><w:szCs w:val="'+sz+'"/><w:lang w:val="en-US" w:eastAsia="zh-CN"/></w:rPr></w:style>';
+}
+const styxml=xml+'<w:styles xmlns:w="'+wns+'">'+sty('Normal','Normal',24,0,0,105)+sty('Title','Title',36,1,45,165)+sty('Heading1','heading 1',31,1,175,90,'<w:outlineLvl w:val="0"/>')+sty('Heading2','heading 2',25,1,130,65,'<w:outlineLvl w:val="1"/>')+sty('Guide','写作提示',19,0,50,105,'<w:ind w:left="250"/>')+sty('Small','Details',21,0,0,65)+sty('Caption','caption',22,0,85,90)+sty('Cell','Table text',21,0,0,0)+'</w:styles>';
+function paragraph(st,t,br=false,head=false,stick=false){
+ let content=st==='Caption'?t.match(/^((?:Figure|Table) S?\d+\.)(.*)$/):null;
+ const run=(s,b)=>'<w:r>'+(b?'<w:rPr><w:b/></w:rPr>':'')+'<w:t xml:space="preserve">'+esc(s)+'</w:t></w:r>';
+ return '<w:p><w:pPr><w:pStyle w:val="'+st+'"/>'+(stick?'<w:keepNext/>':'')+(br?'<w:pageBreakBefore/>':'')+'</w:pPr>'+(content?run(content[1],true)+run(content[2],false):run(t,head))+'</w:p>';
+}
+function tablex(rows){
+ const widths=[2750,2010,2270,2330],border=(x,k)=>'<w:'+x+' w:val="single" w:sz="'+k+'" w:color="000000"/>';
+ return '<w:tbl><w:tblPr><w:tblW w:w="9360" w:type="dxa"/><w:tblBorders>'+border('top',9)+border('bottom',9)+border('insideH',4)+'</w:tblBorders><w:tblLayout w:type="fixed"/><w:tblCellMar>'+['top','left','bottom','right'].map(x=>'<w:'+x+' w:w="88" w:type="dxa"/>').join('')+'</w:tblCellMar></w:tblPr><w:tblGrid>'+widths.map(x=>'<w:gridCol w:w="'+x+'"/>').join('')+'</w:tblGrid>'+rows.map((row,i)=>'<w:tr><w:trPr><w:cantSplit/>'+(i?'':'<w:tblHeader/>')+'</w:trPr>'+row.map((cell,j)=>'<w:tc><w:tcPr><w:tcW w:w="'+widths[j]+'" w:type="dxa"/></w:tcPr>'+paragraph('Cell',cell,false,i===0,i<rows.length-1)+'</w:tc>').join('')+'</w:tr>').join('')+'</w:tbl>';
+}
+function word(ps,tips=true){
+ const sect='<w:sectPr><w:footerReference w:type="default" r:id="rId2"/><w:pgSz w:w="11906" w:h="16838"/><w:pgMar w:top="1190" w:right="1273" w:bottom="1200" w:left="1273" w:header="560" w:footer="580" w:gutter="0"/></w:sectPr>';
+ const body=ps.map((pg,k)=>pg.map(([st,t],i)=>st==='table'?tablex(t):paragraph(st,t,k>0&&i===0&&(tips||t==='Supporting Information'),false,st==='Caption'&&t.startsWith('Table'))).join('')).join('');
+ const rels=arr=>xml+'<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">'+arr.map(([type,target],n)=>'<Relationship Id="rId'+(n+1)+'" Type="'+rel+'/'+type+'" Target="'+target+'"/>').join('')+'</Relationships>';
+ const files={
+ '[Content_Types].xml':xml+'<Types xmlns="http://schemas.openxmlformats.org/package/2006/content-types"><Default Extension="rels" ContentType="application/vnd.openxmlformats-package.relationships+xml"/><Default Extension="xml" ContentType="application/xml"/>'+['document','styles','footer1'].map((x,i)=>'<Override PartName="/word/'+x+'.xml" ContentType="application/vnd.openxmlformats-officedocument.wordprocessingml.'+['document.main','styles','footer'][i]+'+xml"/>').join('')+'</Types>',
+ '_rels/.rels':rels([['officeDocument','word/document.xml']]),
+ 'word/document.xml':xml+'<w:document xmlns:w="'+wns+'" xmlns:r="'+rel+'"><w:body>'+body+sect+'</w:body></w:document>',
+ 'word/styles.xml':styxml,
+ 'word/_rels/document.xml.rels':rels([['styles','styles.xml'],['footer','footer1.xml']]),
+ 'word/footer1.xml':xml+'<w:ftr xmlns:w="'+wns+'"><w:p><w:pPr><w:pStyle w:val="Small"/><w:jc w:val="center"/></w:pPr><w:fldSimple w:instr=" PAGE "><w:r><w:t>1</w:t></w:r></w:fldSimple></w:p></w:ftr>'};
+ return zip(files);
+}
+function zip(files){
+ const enc=new TextEncoder(), pieces=[],cd=[];
+ const n2=x=>[x&255,(x>>>8)&255],n4=x=>[...n2(x),...n2(x>>>16)];
+ let off=0;
+ for(const [key,val] of Object.entries(files)){
+   let name=enc.encode(key),data=enc.encode(val),len=data.length,c=0xffffffff;
+   for(let x of data){c^=x;for(let k=0;k<8;k++)c=(c>>>1)^((c&1)?0xedb88320:0)}
+   const header=[20,0,0,8,0,0,0,0,33,0,...n4(~c),...n4(len),...n4(len),...n2(name.length),0,0];
+   const start=Uint8Array.from([80,75,3,4,...header,...name]);
+   pieces.push(start,data);cd.push(80,75,1,2,20,0,...header,0,0,0,0,0,0,0,0,0,0,...n4(off),...name);off+=start.length+len;
+ }
+ const count=Object.keys(files).length,out=new Uint8Array(off+cd.length+22);let n=0;
+ for(const part of pieces){out.set(part,n);n+=part.length}
+ out.set(cd,n);out.set([80,75,5,6,0,0,0,0,...n2(count),...n2(count),...n4(cd.length),...n4(off),0,0],n+cd.length);return out;
+}
+function latex(ps){
+ const tex=s=>s.replaceAll(/([&_#$%{}])/g,'\\$1').replaceAll('⁻¹','$^{-1}$').replaceAll('“',String.fromCharCode(96,96)).replaceAll('”',"''").replaceAll('–','--');
+ const body=ps.map((pg,k)=>(pg[0][1]==='Supporting Information'?'\\clearpage\n':'')+pg.map(([st,t])=>{
+ if(st==='Guide')return '% '+t;
+ if(st==='table')return '\\begin{center}\n\\small\n\\setlength{\\tabcolsep}{3pt}\n\\begin{tabular}{@{}p{.27\\linewidth}p{.20\\linewidth}p{.22\\linewidth}p{.22\\linewidth}@{}}\n\\hline\n'+t.map(row=>row.map(z=>'{'+tex(z)+'}').join(' & ')+' \\\\ \\hline').join('\n')+'\n\\end{tabular}\n\\end{center}';
+ if(st==='Title')return '{\\raggedright\\Large\\bfseries '+tex(t)+'\\par}';
+ if(st==='Heading1'||st==='Heading2')return '\\'+(st==='Heading1'?'section':'subsection')+'*{'+tex(t)+'}';
+ if(st==='Small'||st==='Caption')return '{\\small '+tex(t)+'\\par}';
+ return '\\noindent '+tex(t)+'\\par';
+ }).join('\n\n')).join('\n\n');
+ return '% Editable generic draft. Replace all bracketed text and verify each statement.\n% Transfer the completed text to the current journal class before submission.\n\\documentclass[12pt,a4paper]{article}\n\\usepackage[margin=25mm]{geometry}\n\\setlength{\\parindent}{0pt}\n\\setlength{\\parskip}{5pt}\n\\setlength{\\emergencystretch}{3em}\n\\begin{document}\n'+body+'\n\\end{document}\n';
+}
+
+const $=id=>document.getElementById(id);
+const ids=['draft','how','compare','library'];
+const aLink=(url,title)=>'<a href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(title)+'</a>';
+const link=(id,title='')=>aLink(byId[id][7],title||byId[id][3]);
+const refs=ids=>'<div class="refs">'+ids.split(' ').map(i=>link(i)).join(' ')+'</div>';
+const item=(title,detail,ids,i)=>'<div class="entry"><h3><span class="num">'+String(i+1).padStart(2,'0')+'</span>'+title+'</h3><p>'+detail+'</p>'+(ids?refs(ids):'')+'</div>';
+const buildCards=items=>'<div class="cards">'+items.map((it,i)=>item(...it,i)).join('')+'</div>';
+function navigation(id){
+ for(const t of ids)$(t).hidden=t!==id;
+ document.querySelectorAll('nav button').forEach(n=>n.setAttribute('aria-pressed',String(n.dataset.tab===id)));
+ if(id==='library')list();
+ if(id==='how')guide();
+ window.scrollTo(0,0);
+}
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>navigation(b.dataset.tab));
+$('top').onclick=()=>window.scrollTo(0,0);
+const opt=(v,k)=>'<option value="'+v+'">'+esc(k)+'</option>';
+$('route').innerHTML=routes.map((r,i)=>opt(i,r[0])).join('');
+$('journal').innerHTML=Object.entries(journal).map(([id,k])=>opt(id,k)).join('');
+function config(){
+ return [+ $('route').value,$('journal').value,$('tips').checked,$('si').checked,$('model').checked,$('theory').checked];
+}
+function showTable(rows){
+ return '<table>'+rows.map((row,i)=>'<tr>'+row.map(v=>i?'<td>'+esc(v)+'</td>':'<th>'+esc(v)+'</th>').join('')+'</tr>').join('')+'</table>';
+}
+const lines=values=>values.map((v,i)=>'<div class="line"><span class="num">'+String(i+1).padStart(2,'0')+'</span><span>'+esc(v)+'</span></div>').join('');
+function refresh(){
+ const [idx,j,tips,si,mod,theory]=config(),a=routes[idx];
+ $('subject').textContent='RESEARCH QUESTION　 /　'+a[0];
+ $('rule').innerHTML=esc(wrule(j))+(j==='none'?'':'　'+link(j,'查看原文 ↗'));
+ $('sample').innerHTML='<div class="serif big">'+esc(a[1])+'</div><p class="focus">'+esc(a[2])+'</p><h3>四幅图如何组织证据</h3>'+lines(a[25].split(' / '))+'<h3>最该核对的实验细节</h3><p class="fine">'+esc(a[7]+' '+a[13])+'</p><h3>结果段落起笔</h3><p class="eng">'+esc(a[17])+'</p><p class="fine">'+esc(a[19])+'</p>'+refs(a[26]);
+ const pg=pages(idx,j,tips,si,mod,theory);
+ $('preview').innerHTML=pg.map((q,k)=>'<h3>第 '+(k+1)+' 部分</h3>'+q.map(([st,t])=>st==='table'?showTable(t):'<p class="eng '+st+'">'+esc(t)+'</p>').join('')).join('');
+ $('status').textContent=pg.length+' 个写作部分，'+pg.flat().filter(x=>x[0]==='table').length+' 张可编辑表格。';
+}
+['route','journal','theory','model','si','tips'].forEach(id=>$(id).addEventListener('change',refresh));
+function save(fmt){
+ const args=config(),pg=pages(...args),isword=fmt==='docx';
+ const data=isword?word(pg,args[2]):latex(pg);
+ const obj=URL.createObjectURL(new Blob([data],{type:isword?'application/vnd.openxmlformats-officedocument.wordprocessingml.document':'text/plain;charset=utf-8'}));
+ const a=document.createElement('a');a.href=obj;a.download='SCI_'+routes[args[0]][0].replace(/[\/\\:*?"<>|]/g,'_')+'_'+args[1]+(args[2]?'_带提示':'_英文')+'.'+fmt;document.body.append(a);a.click();a.remove();
+ setTimeout(()=>URL.revokeObjectURL(obj),30000);
+ $('status').textContent='已生成 '+a.download+'，请查看浏览器下载。';
+}
+$('word').onclick=()=>save('docx');$('tex').onclick=()=>save('tex');
+function guide(){
+ const [idx]=config(),a=routes[idx],x=settings[idx],sg=sentences(idx);
+ const roles=['背景','难点','问题与意义','核心工作','关键对照','主要结果','意义与边界'];
+ $('how').innerHTML='<div class="row"><h2>从问题到结论</h2><button class="minor" id="choose">切换方向，当前为'+esc(a[0])+' ↗</button></div>'+
+ '<p>选择研究方向后，下面的示例标题和七句摘要会随之切换。句数、段数和文献比例用于起草，提交时遵循目标刊的文章类型和指南。</p>'+
+ '<h3>一　先列五项信息，再给论文命名</h3>'+
+ '<p class="fine">依次填研究对象、最有证据的创新、测量或计算方法、具体问题、主要发现。优先选择能把本文与最接近研究区分开的信息。结论尚不明确时，用方法或问题型标题。</p>'+
+ '<p class="eng focus">'+esc(a[1])+'</p><p>'+esc(a[2])+'</p>'+
+ '<h3>二　用七句摘要检验论证是否完整</h3><p class="fine">以约 150 个英文词为起点。第一句给背景，第 2–3 句提出关键难题及价值，第 4–5 句交代设计，第 6–7 句回答问题。填写后去掉编号，按期刊要求合并或拆分。</p>'+
+ '<table><tbody>'+sg.map((s,i)=>'<tr><td style="width:22%"><b>0'+(i+1)+'　'+roles[i]+'</b></td><td class="eng">'+esc(s)+'</td></tr>').join('')+'</tbody></table><p class="eng"><strong>Keywords</strong>　'+esc(x.slice(0,5).join(', '))+'</p>'+
+ '<h3>三　用三个段落让引言逐步收窄</h3>'+
+ lines(['场景与控制因素。先说谁需要什么判断，再写什么干扰了判断，最后指出需要研究的量。','研究进展与缺口。按问题对比两条路线各解决了什么、用了什么对照、还分不清什么。若有两个缺口，分别成段。','本研究与发现。把缺口和新增步骤一一配对。写明对照如何区分解释，并用一句话预告最主要的结果。'])+
+ '<p class="focus"><b>显微光谱的例子</b>　假如前人只留出光谱而没有留出布样，可以追问同一布样的不同视场是否跨越训练集和测试集。只有查过具体论文的划分方式，才能据此陈述文献不足。</p>'+
+ '<h3>四　理论、实验和模型按证据选用</h3>'+buildCards([
+ ['理论方法','写明经典关系为何有效，哪个假设在新条件下失效，修改了哪一项，新增了什么可测预测。若只改了实验设计，直接写设计。','R Q'],
+ ['实验三段','材料与设备 → 变量、对照及操作 → 定量观测、规律和例外。设计表区分独立样本和重复测量。期刊分节时将第三段放在 Results。','EA U'],
+ ['数值模型五段','软件、构建与方程 → 参数来源及标定 → 独立验证 → 工况和求解步骤 → 代表量、偏差与机制。参数拟合、数值收敛和实验验证须分开写。','NI O'],
+ ['光谱分类的对应写法','输入和输出 → 训练折内拟合与调参 → 样本分组验证 → 相同划分上的基线和消融 → 错误、敏感性及适用范围。','CV LK']
+ ])+'<p class="focus">'+esc(a[10]+' '+a[13])+'</p>'+
+ '<h3>五　从图表中写出讨论</h3><p>每幅图先写主要差异及区间，再描述随条件变化的规律，最后用对照评价一种可能机制和另一种解释。结果可独立成节，也可按实验或仿真问题合并讨论。每组数据完整报告一次。</p>'+
+ '<p class="eng focus">The response is consistent with '+esc(a[20])+'. An alternative explanation is '+esc(a[21])+'. Under that explanation, [control] would yield [prediction]. We observed [result], which [qualified interpretation].</p>'+
+ '<p>'+esc(a[23])+'</p><h3>六　总述之后只留下有用的结论</h3>'+
+ '<p>先用一句话回答引言中的核心问题，再选 3–5 条各有证据的发现，包括效应大小、机制辨别及可用范围。条数服从结果，结论不能靠重复方法凑数。只有某一工况成立时，写清限制。</p>'+
+ '<p class="eng focus">'+esc(a[22])+'</p>'+
+ '<h3>七　检查引用时效与证据</h3><p>按问题查找代表团队、主流期刊、竞争路线及相反证据。用“近五年论文数 ÷ 全部参考文献数”检查是否漏查近期进展。80% 仅作补检提示，保留直接相关的经典理论、原始方法、标准及必要的早期研究。</p>'+
+ '<p class="fine">以下资料分别介绍摘要、文章结构、方法与结果的对应关系及补充材料的组织。</p>'+refs('NT PS PD SI');
+ $('choose').onclick=()=>navigation('draft');
+}
+
+
+function synthesis(){
+ $('compare').innerHTML='<h2>不同模板最值得借用的写法</h2><p>先确定这篇文章能回答的一个问题，依次安排主图和对照，再从方法写到结果，最后回写摘要与题名。以下是把不同模板用于光谱、物理和化学研究的具体选择。</p>'+
+ buildCards([
+ ['摘要直接回答问题','用 SPIE 的目的、方法、结果、意义检查内容，再按 Nature 的写法补足“这改变了原来的哪项认识”。写完替换掉空泛的优越性判断。','S NT PS'],
+ ['物理稿先给出可检验预测','按 REVTeX 管理公式和符号，用 JPC 的问题意识解释哪条新观察能区分机制。把详细推导留给附录，正文保留关键假设。','R JP Q'],
+ ['器件稿用测量验证设计','把 IUCr 的装置能力说明和 Optica 的图文结构放在一起。比较同波长、同孔径、同功率定义下的理论、仿真和实测结果。','U O LAM'],
+ ['化学稿按对象追踪证据','ACS 简稿保留制备与表征主线。每个化合物对应独立编号，产率、结构、纯度和性能各用相应证据，补件编号保持一致。','ACS JO BN'],
+ ['分析方法重在用途与验证','按 Eurachem 先定可接受偏差与用途，再按 Analyst 写测量准确度和不确定度。报告校准范围、真实基体和独立验证，按任务选指标。','EA AN NI'],
+ ['光谱稿保留读者能复核的细节','主文放原谱、校准、关键峰和残差。将完整谱线表、采集信息和处理记录分别关联到文件。峰归属、分类重要波段和化学含量须分别论证。','AA NX NR RM'],
+ ['算法稿保证比较公平','Quarto 有助于把图和表关联到同一分析结果。按独立物理实体分组，预处理只从训练折学习，基线与改进法共享划分和评价单位。','QE CV LK'],
+ ['补充材料要能独立使用','按 Capra Lab 区分带提示和纯英文版本。借鉴 Optica 补件和 Grimm 等的索引方式，为每项主结论注明原始文件、参数与复算入口。','CL OS SI'],
+ ['把投稿附件分开写','按 CAS 预留亮点和图文摘要。亮点逐条写发现，图文摘要展示对象、关键对照和变化方向，最终按目标刊规定单独提交。','CAS SA VS'],
+ ['文末信息逐项查证','按 AIP、Springer Nature 和 Copernicus 分开处理作者贡献、资助、利益、数据与代码。公开状态应与实际仓库权限一致。','A SP CO']
+ ])+'<h2>同一篇稿件换刊时，哪些地方要改</h2><p class="fine">以原始研究论文为主。指南和投稿系统随时可能更新，点击刊名回到原文。选择目标刊只带入部分提示，不会自动套用出版社的完整排版。</p>'+
+ '<table id="journalTable"><thead><tr><th>期刊与指南</th><th>写作及文件要求</th><th style="width:19%">起草入口</th></tr></thead><tbody>'+
+ [['AC','ACS'],['JP','ACS'],['SA','EL'],['VS','CAS'],['AP','CL'],['AN','RS'],['JA','RS'],['JO','ACS'],['O','OS']].map(([i,k])=>'<tr><td>'+link(i,journal[i])+'</td><td>'+esc(wrule(i))+'</td><td>'+link(k,({ACS:'ACS 简稿',EL:'elsarticle',CAS:'CAS 参考',CL:'通用 Word 参考',RS:'RSC',OS:'补充材料'})[k])+'</td></tr>').join('')+
+ '</tbody></table><p class="fine">核对收录范围时，RSC 期刊页对 '+['analyst','pccp','journal-of-analytical-atomic-spectrometry','analytical-methods'].map((s,i)=>aLink('https://www.rsc.org/publishing/journals/'+s,['Analyst','PCCP','JAAS','Analytical Methods'][i])).join('、')+' 均标注 Web of Science SCIE。全库包含通用写作工具，未逐刊核实 SCIE 收录。选刊可另查 '+aLink('https://mjl.clarivate.com/','Clarivate Master Journal List')+'。</p>'+
+ '<h2>投稿前最后核对</h2><ol class="plain"><li>用一句话复述本文解决的问题，再找到回答它的主图、对照与原始文件。</li><li>核对单位、正负号、独立样本数、技术重复、区间定义和排除数量。摘要与主表中的数值要一致。</li><li>确认目标刊使用哪种摘要、引言标题、图文摘要、亮点、TOC 图、参考文献和匿名审稿方式。</li><li>用 Word 样式窗格选中“写作提示”的所有实例后删除，或从网页导出无提示版。按需去掉可选小节，检查所有方括号、交叉引用与图序。</li><li>查证引用和授权，确认作者、基金与声明，重新打开提交包内的主文、支持材料、数据和图件。</li></ol>';
+}
+function list(){
+ const query=$('query').value.toLowerCase().trim().split(/\s+/),k=$('category').value,d=$('area').value,f=$('format').value;
+ const rows=DB.filter(r=>(!k||k===r[1])&&r[2].includes(d)&&r[4].includes(f)&&query.every(t=>(r.slice(2).join(' ')+' '+kind[Number(r[1])]).toLowerCase().includes(t)));
+ $('hits').textContent=rows.length?'匹配 '+rows.length+' / '+DB.length+' 条。点击名称查看来源，部分条目另附编辑器或说明页。':'没有符合全部条件的条目，可减少筛选条件或重置。';
+ $('rows').innerHTML=rows.map(r=>'<tr><td><strong>'+link(r[0])+'</strong><small>'+esc(r[5])+'　'+esc(r[4])+'</small>'+(r[9]?aLink(r[9],'配套资料 ↗'):'')+'</td><td>'+kind[+r[1]]+'<small>'+esc(r[6])+'</small></td><td>'+esc(r[8])+'</td></tr>').join('');
+}
+for(const id of ['query','category','area','format'])$(id).oninput=list;
+$('reset').onclick=()=>{for(const id of ['query','category','area','format'])$(id).value='';list()};
+refresh();guide();synthesis();list();
+</script></html>
