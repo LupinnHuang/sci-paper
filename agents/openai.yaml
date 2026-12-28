@@ -1,0 +1,4 @@
+interface:
+  display_name: "SCI 论文写作"
+  short_description: "用物理、化学与光谱学模板撰写论文，核对实验、图表和结论"
+  default_prompt: "使用 $sci-paper，依据当前项目的稿件、数据和图表，按分节写法完成指定的论文部分，并单列待核实的信息。"
