@@ -1,15 +1,40 @@
-# 本地写作资料与查词方法
+# 查词、选句与原书索引
+
+## 内置词汇和句型
+
+普通查词与写作直接使用以下资源。它们按科研场景原创编排，编号仅用于本库定位。想核对原书的具体条目或页码时，再看下方的可选步骤。
+
+- [通用词汇 A](academic.md)、[专业词汇 T](technical.md) 收录英文词头、中文用途、相关词形和搭配。先按用途找词，再结合句法确定词形和介词。
+- [句型 S](frames.md) 按论文各节列出中文意图、英文句架和使用条件。先检查条件，再替换方括号内的内容，调整单复数、冠词、时态和语气。完成稿中去掉示例占位符。
+- 直接双击 [离线检索页](../assets/wording.html) 可搜索中英文、浏览栏目和复制。页面自带数据，可单独使用。没有浏览器或 Python 时，也可在以上三份 Markdown 中按词或编号查找。
+
+从技能根目录用 Python 3 运行 [检索脚本](../scripts/wording.py) 时，默认只读内置表格，用不到第三方包。示例如下。
+
+```sh
+python -B -X utf8 scripts/wording.py "conduct an analysis"
+python -B -X utf8 scripts/wording.py spectra --kind technical
+python -B -X utf8 scripts/wording.py 研究缺口 --kind frames --limit 3
+python -B -X utf8 scripts/wording.py S110
+python -B -X utf8 scripts/wording.py --kind frames --sections
+python -B -X utf8 scripts/wording.py --section 审稿回复
+```
+
+`--kind` 可选 `academic`、`technical`、`words`（前两者）、`frames` 或 `all`。默认各显示最多五条词条和五条句型。优先匹配编号、词头、词形或整条搭配，其次查说明、栏目和相关意图。多词命中可能只表示出现在同一行，引用搭配前请核对具体短语。没有命中时改用核心词或短一些的中文用途，勿编造编号或页码。
+
+示例中 S110 只适用于所有测试区域都来自训练时已见的样本，且区域确实留出。若测试集是全新的独立样本，应根据实际划分重新表述。只有用户要求查找来源时才需要随文列出编号。
+
+## 原始资料的定位方法
 
 按编号定位写作方法。页码从 PDF 的第 1 页起算，可能与印刷页码不同。编号沿用资料目录，10 为网页，未计入 22 份 PDF。仓库提供提炼的写作方法与查阅索引，第三方 PDF 不随仓库分发。起草、审阅和润色无需下载这些资料。
 
-## 快速查用
+### 核对教材时的页码
 
 - 句型按“要表达的关系”查 00，按文章位置查 11–18。择短小的常用结构，依据研究事实重新组织。00 为 John Morley 的 2021 年增强版第 3 版，156 页。引言 8、综述 33、方法 48、结果 58、讨论 66、结论 74、摘要 130、致谢 133。
 - 校准语气查 00 第 85、89 页。分类 100、比较 103、定义 107、趋势 112、数量 114、因果 116、举例 120、过渡 122、共识 126、时间 128。查拼写、标点、冠词、句段和常见混淆词时看第 142–156 页。
 
-## 可选的本地查词工具
+## 可选的原表核对模式
 
-[查词脚本](../scripts/wording.py) 仅读取两份本地词表。它不会联网、上传文件或生成缓存。使用者可以直接查原表，也可以在仓库根目录按以下步骤启用脚本。
+[查词脚本](../scripts/wording.py) 传入 `--pdf-dir` 时改查 02、03 两份原表。该模式提供原始编号和 PDF 页码，与内置库的选词和编号相互独立。只想用内置库时跳过以下步骤。
 
 1. 将 [Pearson 学术搭配表（诺丁汉大学托管）](https://xerte.nottingham.ac.uk/USER-FILES/50205-zalzps-site/media/Vocabulary_images/Collocations/Academic_Collocation_List.pdf) 与 [AWL 学术词族表（波士顿大学托管）](https://blogs.bu.edu/lacroixj/files/2012/11/Academic-Word-List.pdf) 保存到仓库外的同一个目录。示例目录是 `../wordlists`。
 2. 文件名分别使用 `02 Academic Collocation List.pdf` 和 `03 Academic Word List.pdf`。保留编号后的空格。每个编号只放一个对应文件。

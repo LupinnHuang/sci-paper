@@ -44,7 +44,7 @@
 
 ## 搭配与精简
 
-**从核心名词反查。** 先确定是仪器、信号、误差还是推断。用 02 找附近的动词、修饰语和介词，再用 03 检查词形和拼写。遇到专业搭配，优先参照稿件和该领域真实用法。词表收录只说明有这种用法。不能据此增加 highly、reliable、significant、random 或 validated。写法冲突时优先保留技术定义、目标期刊要求与稿件一致性。
+**从核心名词反查。** 先确定是仪器、信号、误差还是推断。先在[通用词汇](academic.md)或[专业词汇](technical.md)核对搭配和词形，再按意图查[句型](frames.md)的使用条件。可在[离线页](../assets/wording.html)查中英文。需要核对原表时再查 02、03。遇到专业搭配，优先参照稿件和该领域真实用法。词表收录只说明有这种用法。不能据此增加 highly、reliable、significant、random 或 validated。写法冲突时优先保留技术定义、目标期刊要求与稿件一致性。
 
 - 词族帮助检查词形。variance 指方差时不能换成泛指差异的 variation。validate 是动作，validation 是过程，validity 是对推断是否成立的判断。hypothesis 的复数为 hypotheses。锁定英美拼写体系，专名和引文照原文。
 - 若只需表达分析动作，可把 We conducted an analysis of the spectra. 改为 We analyzed the spectra. 若有明确方法名，We performed principal component analysis on the spectra. 应保留方法。名词化可用于已经定义的概念或承接上文，连续空泛名词和弱动词才优先还原。
