@@ -4,7 +4,7 @@
 
 *A Chinese-guided Codex skill for drafting scientific manuscripts in English. Includes seven research tracks, an offline workbook and an optional Node.js CLI.*
 
-[下载项目 ZIP](https://github.com/LupinnHuang/sci-paper/archive/refs/heads/main.zip) · [分节写法](references/writing.md) · [领域检查清单](references/evidence.md) · [Word 模板](assets/SCI论文写作模板.docx)
+[下载项目 ZIP](https://github.com/LupinnHuang/sci-paper/archive/refs/heads/main.zip) · [分节写法](references/writing.md) · [英文表达与改稿](references/language.md) · [证据检查](references/evidence.md) · [资料索引与查词](references/handbooks.md) · [Word 模板](assets/SCI论文写作模板.docx)
 
 ## 从一个问题开始
 
@@ -16,6 +16,14 @@ $sci-paper 请根据样品表和分类结果，只写一段英文摘要，限 15
 ```
 
 如果没有独立布样验证，摘要就应限定在实际测试的对象上。每种研究方向都有类似的检查点，帮助作者在写作时区分测到了什么、哪些解释仍需验证。
+
+## 从数据到英文表达
+
+[分节写法](references/writing.md) 和 [英文表达与改稿](references/language.md) 整合了 22 份学术写作资料的要点，覆盖引言的研究缺口、文献转述、时态与语气、图表说明和结论边界。
+
+- **核对结果。** 假设两批样品分别识别正确 18/20 和 40/80。按样品合并为 58/100，两个批次的准确率等权平均为 70%。写作时先说明分母和聚合方式。
+- **精简英文。** 将 “We conducted an analysis of the spectra before calibration.” 改为 “We analyzed the spectra before calibration.”，保留校准前这一条件。原文指定了分析方法时也要保留方法名。
+- **按需查词。** [可选的 Python 工具](references/handbooks.md) 可用两份本地 PDF 查询 2,469 个编号搭配和 570 个词族，并返回原页。日常写作和生成模板无需安装此工具。
 
 ## 两种用法
 
@@ -64,7 +72,7 @@ $sci-paper 检查仿真与实测是否混写。请先列问题和原文位置，
 
 写作框架包括七句摘要、三段引言、三段实验、五段模型和总分式结论。按证据选用，句数、篇幅和文献年份比例均为起草参考。模板中的过去时和示例操作不代表实验已完成。
 
-## 可选命令行工具
+## 可选的模板命令行工具
 
 需要 Node.js 18 或以上，无需安装 npm 包。在仓库根目录运行下列命令。输出文件写到仓库外，已有文件不会被覆盖。
 
@@ -82,6 +90,8 @@ node --test scripts/test.cjs
 
 ## 资料与许可
 
-资料库含 68 条索引，按来源条目计数。其中 35 条标有开放许可依据，12 条是其他公开模板入口，21 条是写作、测量和报告参考。期刊收录、稿件类型、格式与声明要求可能变化，请在投稿前核对目标刊官网。
+离线模板库含 68 条索引，按来源条目计数。其中 35 条标有开放许可依据，12 条是其他公开模板入口，21 条是写作、测量和报告参考。期刊收录、稿件类型、格式与声明要求可能变化，请在投稿前核对目标刊官网。
+
+另有 [22 份写作资料的查阅索引](references/handbooks.md)。仓库不包含这些第三方 PDF。
 
 本仓库的原创代码、写作指导与模板采用 [MIT 许可证](LICENSE)。资料库收录的第三方链接、期刊名称、原始论文和外部模板仍适用各自的权利与许可条款。
