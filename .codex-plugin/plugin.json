@@ -1,0 +1,34 @@
+{
+  "name": "sci-paper",
+  "version": "1.0.0",
+  "description": "SCI 科研写作助手。按项目证据起草和润色论文，查文献、核对 DOI、适配期刊并逐条答复审稿意见。",
+  "author": {
+    "name": "LupinnHuang",
+    "url": "https://github.com/LupinnHuang"
+  },
+  "repository": "https://github.com/LupinnHuang/sci-paper",
+  "license": "MIT",
+  "keywords": [
+    "academic-writing",
+    "spectroscopy",
+    "literature",
+    "crossref",
+    "peer-review"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "SCI 论文写作",
+    "shortDescription": "从实验记录到英文稿，查词、核对引文并逐条回复审稿人",
+    "longDescription": "结合实验记录、图表和证据边界起草或修改论文。内置七个研究方向、学术词句库和 Word / LaTeX 模板。可在本地检查引用与稿件，按需访问 Crossref 查找文献和核对 DOI 元数据。",
+    "developerName": "LupinnHuang",
+    "category": "Productivity",
+    "websiteURL": "https://github.com/LupinnHuang/sci-paper",
+    "defaultPrompt": [
+      "根据样品表和结果写一段英文摘要，指出无法支持的结论。",
+      "核对这组 DOI 与题名和年份，再标记需要读原文的论断。",
+      "按审稿意见逐点写英文回复，把尚未完成的实验单列。"
+    ],
+    "brandColor": "#000000"
+  }
+}
