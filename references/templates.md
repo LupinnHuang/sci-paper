@@ -4,7 +4,7 @@
 
 ## 调用内置资料
 
-路径均相对本技能。保持工作目录在项目中，将下方脚本路径替换为当前 SKILL.md 所在目录内的实际路径。使用本机 Node.js 18 或以上，无需安装 npm 包。以下示例使用 Windows PowerShell 和默认安装目录。
+路径均相对本技能。保持工作目录在项目中，将下方脚本路径替换为仓库根目录下 scripts/sci.cjs 的实际路径。从插件的 skills/sci-paper/ 入口向上两级到达插件根目录。使用本机 Node.js 18 或以上，无需安装 npm 包。以下示例使用 Windows PowerShell 和默认安装目录。
 
 ```powershell
 $paper = Join-Path $HOME '.codex\skills\sci-paper\scripts\sci.cjs'
