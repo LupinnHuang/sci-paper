@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "sci-writing": {
+      "command": "python",
+      "args": [
+        "-B",
+        "-X",
+        "utf8",
+        "./scripts/paper_mcp.py"
+      ],
+      "cwd": "."
+    }
+  }
+}

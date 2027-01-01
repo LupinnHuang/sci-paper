@@ -1,17 +1,67 @@
-# sci-paper · SCI 论文写作助手
+# SCI Paper · 科研写作插件
 
-用中文梳理论证，用英文起草论文。这个 Codex Skill 面向物理、化学与光谱学研究，能从实验记录、图表和已有稿件出发，写一个段落、检查一项结论，或生成一份可编辑的论文模板。
+从一个科学问题出发，在 Codex 中检索文献、整理证据、起草或润色英文论文，再核对稿件和审稿回复。插件沿用 [sci-paper 写作技能](SKILL.md)，提供九个只读工具、七个研究方向、可独立使用的离线词句库和论文模板。
 
-*A Chinese-guided Codex skill for drafting scientific manuscripts in English. Includes seven research tracks, a searchable offline vocabulary and sentence bank, and a template workbook.*
+*A Codex plugin for evidence-based scientific writing, citation checks and revision. Includes an offline bilingual phrase bank, journal templates and optional Crossref lookups.*
 
-[下载项目 ZIP](https://github.com/LupinnHuang/sci-paper/archive/refs/heads/main.zip) · [分节写法](references/writing.md) · [英文表达与改稿](references/language.md) · [证据检查](references/evidence.md) · [离线词句库](assets/wording.html) · [资料索引与查词](references/handbooks.md) · [Word 模板](assets/SCI论文写作模板.docx)
+[下载完整 ZIP](https://github.com/LupinnHuang/sci-paper/archive/refs/heads/main.zip) · [写作方法](references/writing.md) · [论文润色](references/language.md) · [证据检查](references/evidence.md) · [文献到返修](references/publication.md) · [离线词句库](assets/wording.html) · [Word 模板](assets/SCI论文写作模板.docx)
+
+## 安装插件
+
+使用支持 `codex plugin` 的 Codex CLI。运行 `python --version` 确认当前命令指向 Python 3.10 或更高版本。期刊概览和 Markdown 模板两个工具另需 Node.js 18 或更高版本。无需 pip、npm 包或 API 密钥。GitHub 安装方式需要 Git。
+
+```sh
+codex plugin marketplace add LupinnHuang/sci-paper --ref main
+codex plugin add sci-paper@lupinn-research
+codex plugin list --marketplace lupinn-research --json
+```
+
+已经下载 ZIP 时，保留解压目录，在含 `.agents` 和 `.codex-plugin` 的仓库根目录将第一条命令改为 `codex plugin marketplace add .`。两种来源任选一种。安装后新开对话，选择 **SCI 论文写作** 或明确指定 `$sci-paper:sci-paper`。在已有个人版 `$sci-paper` 的机器上，带前缀的名称指向插件。
+
+```text
+$sci-paper:sci-paper 只润色这一段，检查改动前后的数值、单位、否定和引用是否一致。
+$sci-paper:sci-paper 用公开关键词 Raman spectroscopy 检索 3 条候选文献，区分期刊论文和章节。
+$sci-paper:sci-paper 核对 DOI 10.1038/nature14539 与题名 Deep learning、年份 2015 是否一致。
+$sci-paper:sci-paper 把这封审稿信分项编号，对照修订稿拟英文回复。尚未完成的工作单列。
+```
+
+运行 `codex mcp list` 可检查本地服务 `sci-writing`。若系统只有 `python3` 命令，可在本地解压版的 [.mcp.json](.mcp.json) 中将 `command` 改成可用的 Python 解释器，再从该目录安装。Git 来源更新时先运行 `codex plugin marketplace upgrade lupinn-research`，在插件管理界面检查已安装版本。卸载用 `codex plugin remove sci-paper@lupinn-research`。仓库提供的是 Codex 本地插件，不要求将稿件上传到公开服务。
+
+## 九个工具如何配合
+
+| 任务 | 工具 | 可核查的输出 |
+|---|---|---|
+| 起草和润色 | `writing_guide` | 按节读取写作、语言、证据、期刊和返修指南 |
+| 选词和句型 | `lookup_wording` | 中文意图、英文搭配、词形、句架及使用条件 |
+| 查找候选文献 | `search_literature` | Crossref 书目、文献类型、年份和 DOI 链接 |
+| 核对单条引文 | `verify_doi` | 登记题名、出版年份与本地比对结果 |
+| 期刊与方向 | `journal_brief` | 输入方向和可选期刊代码，查看图序、证据与模板说明。不传方向可列出代码 |
+| 准备空白稿 | `paper_template` | 可选理论、模型和补充材料的 Markdown 模板 |
+| 投稿前检查 | `audit_manuscript` | 词数估计、占位符、可识别的引文缺项和重复 DOI，含行号 |
+| 改稿前后核对 | `compare_revision` | 数值、单位、方向、限定词和引文的增减 |
+| 审稿回复 | `review_tracker` | 漏答、重复、未定位、缺依据和仍属计划的事项 |
+
+本地工具不改文件。写作和返修由 Codex 结合材料完成，按用户授权范围另存或修改文稿。工具只接收文本，不会自动读取 Word、PDF 或目录。先让助手读取获准使用的材料，再传入需要比较的文本。
+
+**哪些内容会联网**　九个工具中仅 `search_literature` 和 `verify_doi` 访问 [Crossref](https://www.crossref.org/documentation/retrieve-metadata/rest-api/)。前者发送检索词与条数，后者仅发送 DOI。勿把未公开资料当成检索词。比对标题与年份在本机完成。Codex 模型处理、另行浏览原文或打开外部链接仍遵循各自的数据设置。保密项目请按所在单位的要求操作。
+
+**如何理解结果**　元数据一致不能证明论文支持具体主张。应回到原始文献、图表、更正和补充材料。稿件工具能识别常见方括号数字引用、编号文献表及部分 LaTeX 引用命令。作者年份制、外部文献库、公式、词序调换及上下文含义需人工复核。按目标刊最新作者指南确认字数、格式与声明。
+
+也可在仓库根目录直接运行下列命令。后两条需要自行提供 UTF-8 纯文本、Markdown 或 TeX 稿件。
+
+```sh
+python -B -X utf8 scripts/literature.py search "Raman spectroscopy" --limit 3
+python -B -X utf8 scripts/literature.py verify 10.1038/nature14539 --title "Deep learning" --year 2015
+python -B -X utf8 scripts/manuscript.py audit paper.md
+python -B -X utf8 scripts/manuscript.py compare before.txt after.txt
+```
 
 ## 从一个问题开始
 
 假设一项研究把同一块布里的多个区域随机分进了训练集和测试集。论文应该写“能区分这些区域”，还是“能识别从未见过的布样”？
 
 ```text
-$sci-paper 请根据样品表和分类结果，只写一段英文摘要，限 150 词。
+$sci-paper:sci-paper 请根据样品表和分类结果，只写一段英文摘要，限 150 词。
 先核对数据按布样还是按 ROI 划分。把不能由现有实验支持的说法单独列出。
 ```
 
@@ -50,26 +100,13 @@ python -B -X utf8 scripts/wording.py --section 光谱
 
 内置库和第三方原表的条目、编号各自独立。仅核对 Pearson 搭配表或 AWL 词族表的原文与页码时，按[原表核对说明](references/handbooks.md)提供两个指定版本的 PDF 及可选依赖。
 
-## 两种用法
+## 单独使用 Skill 或模板
 
-### 在 Codex 中使用
+### 只安装 Skill
 
-将整个仓库放在个人技能目录的 `sci-paper` 文件夹下，确保 `SKILL.md` 直接位于该文件夹内。使用 Git 可执行下面的命令。已有同名目录时先检查已有版本，避免覆盖个人修改。
+不需要 MCP 工具时，解压后只将根目录的 `SKILL.md`、`agents/`、`references/`、`assets/` 和 `scripts/` 放入个人技能目录的 `sci-paper` 文件夹。不要覆盖已有私人改动。独立使用时可调用查词、文献、文本和模板命令，插件服务及插件集成测试需要完整仓库。
 
-**Windows PowerShell**
-
-```powershell
-$base = if ($env:CODEX_HOME) { $env:CODEX_HOME } else { Join-Path $HOME '.codex' }
-git clone https://github.com/LupinnHuang/sci-paper.git (Join-Path $base 'skills/sci-paper')
-```
-
-**macOS / Linux**
-
-```bash
-git clone https://github.com/LupinnHuang/sci-paper.git "${CODEX_HOME:-$HOME/.codex}/skills/sci-paper"
-```
-
-打开新对话，输入 `$sci-paper` 和任务。最好同时指定目标期刊、要写的章节、可用数据和字数。以下请求都可以直接改用。
+打开新对话，输入 `$sci-paper` 和任务。最好同时指定目标期刊、要写的章节、可用数据和字数。以下请求也适用于插件，使用时将名称替换成 `$sci-paper:sci-paper`。
 
 ```text
 $sci-paper 只修改引言第二段。按科学问题归纳两条研究路线，保留原文献编号。
@@ -112,6 +149,17 @@ node --test scripts/test.cjs
 ```
 
 [工具说明](references/templates.md) 列出期刊代号和开关。修改网页生成器时，请审阅变更后同步更新 `scripts/sci.cjs` 里的 HTML SHA-256 值，重新生成默认 Word 范本，再运行测试。
+
+## 插件验收
+
+[插件清单](.codex-plugin/plugin.json)、[仓库安装目录](.agents/plugins/marketplace.json)、[技能入口](skills/sci-paper/SKILL.md) 和 [工具服务](scripts/paper_mcp.py) 复用仓库根目录中的资源。在完整仓库根目录运行下列离线测试。文献测试使用模拟记录，联网实测可用前面的 DOI 命令。
+
+```sh
+python -B -S -X utf8 -m unittest discover -s scripts -p "test_*.py"
+node --test scripts/test.cjs
+```
+
+安装后可用一个小例子验收。让插件只检查 `The signal may increase at 8 GPa [2].` 改为 `The signal increases at 18 GPa [3].` 的差异。应指出压力值、引用号和推测语气发生变化，不能据此擅自确定哪一版正确。
 
 ## 维护内置库
 
